@@ -614,7 +614,8 @@
     <div class="controls">
       <div class="controls-top">
         <div class="tabs" id="tabs">
-          <button class="tab-btn active" data-target="matutino">Matutino</button>
+          <button class="tab-btn active" data-target="todos">Todos</button>
+          <button class="tab-btn" data-target="matutino">Matutino</button>
           <button class="tab-btn" data-target="anos-finais">Anos Finais</button>
           <button class="tab-btn" data-target="vespertino">Vespertino</button>
           <button class="tab-btn" data-target="integral">Sugestão Integral</button>
@@ -1919,7 +1920,7 @@
       "almoco": "Escala Semanal por Dia e Horário de Almoço (Segunda a Sexta)"
     };
 
-    let currentTab = "matutino";
+    let currentTab = "todos";
 
     function resolveTeacher(text, section) {
       if (!text) return null;
@@ -1945,8 +1946,8 @@
         return "Prof. Artes — Ed. Infantil Integral";
       }
       if (u.includes("EDUCAÇÃO DIGITAL") || u.includes("INTERAÇÃO DIGITAL")) return "Prof. Educação Digital (Integral)";
-      if (u.includes("LAB. PED. I")) return "Prof. Lab. Ped. I — Linguagens";
       if (u.includes("LAB. PED. II")) return "Prof. Lab. Ped. II — Matemática";
+      if (u.includes("LAB. PED. I")) return "Prof. Lab. Ped. I — Linguagens";
       if (u.includes("LÚCIO")) return "Prof. Lúcio (Português)";
       if (u.includes("MATEMÁTICA") && section === "anos-finais") return "Prof. Matemática (Anos Finais)";
       if (u.includes("CRISTINA")) return "Prof.ª Cristina (Geografia)";
@@ -1962,7 +1963,7 @@
       if (u.includes("MARITÂNIA")) return "Prof.ª Maritânia (Regente Pré I-B)";
       if (u.includes("EDERLI")) return "Prof.ª Ederli (Regente 1º A)";
       if (u.includes("MARGARETE")) return "Prof.ª Margarete (Regente 1º B)";
-      if (u === "2º ANO A") return "Prof.ª Alexandra (Regente 2º A)";
+      if (u.includes("ALEXANDRA")) return "Prof.ª Alexandra (Regente 2º A)";
       if (u.includes("ARIANA")) return "Prof.ª Ariana (Regente 4º / 3º A)";
       return null;
     }
@@ -2446,9 +2447,9 @@
       const wrapper = document.getElementById("sectionsWrapper");
       wrapper.classList.toggle("turma-filtered-mode", selectedTurma !== "all");
 
-      // Show all sections when any filter (turma, professor, sala, or query) is active
+      // Show all sections when on "Todos" tab or when any filter (turma, professor, sala, or query) is active
       document.querySelectorAll(".section").forEach(sec => {
-        if (hasAnyFilter) {
+        if (hasAnyFilter || currentTab === "todos") {
           sec.classList.add("active");
         } else {
           sec.classList.toggle("active", sec.id === currentTab);
