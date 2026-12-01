@@ -375,19 +375,38 @@
       overflow-x: auto;
     }
 
+    .sections-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sections-wrapper.turma-filtered-mode #matutino { order: 1; }
+    .sections-wrapper.turma-filtered-mode #anos-finais { order: 2; }
+    .sections-wrapper.turma-filtered-mode #integral { order: 3; }
+    .sections-wrapper.turma-filtered-mode #vespertino { order: 4; }
+    .sections-wrapper.turma-filtered-mode #almoco { order: 5; }
+
     table {
       width: 100%;
       border-collapse: collapse;
       min-width: 680px;
     }
 
+    table.schedule-table {
+      table-layout: fixed;
+      width: 100%;
+      min-width: 680px;
+    }
+
     th, td {
-      padding: 0.58rem 0.65rem;
+      padding: 0.58rem 0.55rem;
       text-align: center;
       border-bottom: 1px solid #cbd5e1;
       border-right: 1px solid #cbd5e1;
       font-size: 0.85rem;
       vertical-align: middle;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
 
     th:last-child, td:last-child {
@@ -560,8 +579,9 @@
         margin-bottom: 1rem !important;
         border: 1px solid #64748b !important;
       }
-      table {
+      table, table.schedule-table {
         min-width: 100% !important;
+        width: 100% !important;
       }
       th, td {
         padding: 0.38rem 0.45rem !important;
@@ -661,11 +681,13 @@
       Nenhum horário encontrado para os filtros selecionados.
     </div>
 
-    <div id="matutino" class="section active"></div>
-    <div id="anos-finais" class="section"></div>
-    <div id="vespertino" class="section"></div>
-    <div id="integral" class="section"></div>
-    <div id="almoco" class="section"></div>
+    <div id="sectionsWrapper" class="sections-wrapper">
+      <div id="matutino" class="section active"></div>
+      <div id="anos-finais" class="section"></div>
+      <div id="vespertino" class="section"></div>
+      <div id="integral" class="section"></div>
+      <div id="almoco" class="section"></div>
+    </div>
   </div>
 
   <footer>
@@ -1195,38 +1217,38 @@
       "nome": "2º ANO - A",
       "aulas": [
         [
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
           "LITERATURA",
-          "2º ANO A",
-          "2º ANO A",
-          "2º ANO A"
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)"
         ],
         [
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
           "ESPANHOL",
-          "2º ANO A",
-          "2º ANO A",
-          "2º ANO A"
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)"
         ],
         [
           "ARTE",
           "ESPANHOL",
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
           "ED. FÍSICA (FÁBIO)",
-          "2º ANO A"
+          "2º ANO A (ALEXANDRA)"
         ],
         [
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
           "XAD (FÁBIO)",
-          "2º ANO A",
-          "2º ANO A",
-          "2º ANO A"
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)"
         ],
         [
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
           "ED. FÍSICA (FÁBIO)",
-          "2º ANO A",
-          "2º ANO A",
+          "2º ANO A (ALEXANDRA)",
+          "2º ANO A (ALEXANDRA)",
           "ED. FÍSICA (FÁBIO)"
         ]
       ]
@@ -1873,7 +1895,7 @@
     "border": "#06B6D4",
     "text": "#155E75"
   },
-  "Prof. Regente 2º ANO A": {
+  "Prof.ª Alexandra (Regente 2º A)": {
     "bg": "#D9F99D",
     "border": "#65A30D",
     "text": "#3F6212"
@@ -1937,9 +1959,78 @@
       if (u.includes("MARITÂNIA")) return "Prof.ª Maritânia (Regente Pré I-B)";
       if (u.includes("EDERLI")) return "Prof.ª Ederli (Regente 1º A)";
       if (u.includes("MARGARETE")) return "Prof.ª Margarete (Regente 1º B)";
-      if (u === "2º ANO A") return "Prof. Regente 2º ANO A";
+      if (u === "2º ANO A") return "Prof.ª Alexandra (Regente 2º A)";
       if (u.includes("ARIANA")) return "Prof.ª Ariana (Regente 4º / 3º A)";
       return null;
+    }
+
+    const turmaGroupMeta = {
+      "PRÉ I - B": { label: "PRÉ I - B (Integral Matutino + Vespertino)", order: 1 },
+      "PRÉ II - A": { label: "PRÉ II - A (Matutino + Integral Vespertino)", order: 2 },
+      "PRÉ II - B": { label: "PRÉ II - B (Integral Matutino + Vespertino)", order: 3 },
+      "PRÉ MISTO ENG. VELHO": { label: "PRÉ MISTO ENG. VELHO (Matutino)", order: 4 },
+      "1º ANO - A": { label: "1º ANO - A (Integral Matutino + Vespertino)", order: 5 },
+      "1º ANO - B": { label: "1º ANO - B (Integral Matutino + Vespertino)", order: 6 },
+      "2º ANO - A": { label: "2º ANO - A (Integral Matutino + Vespertino)", order: 7 },
+      "2º ANO - B": { label: "2º ANO - B (Integral Matutino + Vespertino)", order: 8 },
+      "3º ANO - A": { label: "3º ANO - A (Integral Matutino + Vespertino)", order: 9 },
+      "4º ANO": { label: "4º ANO (Matutino + Integral Vespertino)", order: 10 },
+      "5º ANO": { label: "5º ANO (Matutino)", order: 11 },
+      "6º ANO": { label: "6º ANO (Anos Finais — Matutino)", order: 12 },
+      "7º ANO": { label: "7º ANO (Anos Finais — Matutino)", order: 13 },
+      "8º ANO": { label: "8º ANO (Anos Finais — Matutino)", order: 14 },
+      "9º ANO": { label: "9º ANO (Anos Finais — Matutino)", order: 15 }
+    };
+
+    function getCanonicalTurmaGroup(secKey, turma) {
+      const n = turma.nome.trim();
+      if (secKey === "integral") {
+        if (n === "1º ANO A") return "1º ANO - A";
+        if (n === "1º ANO B") return "1º ANO - B";
+        if (n === "2º ANO A") return "2º ANO - A";
+        if (n === "2º ANO B") return "2º ANO - B";
+        if (n === "3º ANO") return "3º ANO - A";
+        if (n.startsWith("PRÉ I - B")) return "PRÉ I - B";
+        if (n.startsWith("PRÉ II - B")) return "PRÉ II - B";
+        if (n === "4º ANO") return "4º ANO";
+        if (n.startsWith("PRÉ II - A")) return "PRÉ II - A";
+      }
+      return n;
+    }
+
+    function getCardTitle(secKey, turma, groupName) {
+      if (secKey === "matutino") return `${groupName} — Regular Matutino`;
+      if (secKey === "anos-finais") return `${groupName} — Anos Finais (Matutino)`;
+      if (secKey === "vespertino") return `${groupName} — Regular Vespertino`;
+      if (secKey === "integral") return `${groupName} — Integral ${turma.turno}`;
+      return turma.nome;
+    }
+
+    function buildColgroupHtml(aulasMatrix, firstColPx = 68, isConsolidated = false) {
+      const emptyDays = [0, 1, 2, 3, 4].map(dIdx => {
+        if (isConsolidated) {
+          return aulasMatrix.every(rowEntries => !rowEntries[dIdx] || rowEntries[dIdx].length === 0);
+        }
+        return aulasMatrix.every(row => {
+          const val = (row[dIdx] || "").trim();
+          return val === "" || val === "-" || val === "—";
+        });
+      });
+
+      const emptyCount = emptyDays.filter(Boolean).length;
+      const activeCount = 5 - emptyCount;
+      const emptyColPx = 64;
+      const fixedTotal = firstColPx + emptyCount * emptyColPx;
+
+      let cols = `<col style="width: ${firstColPx}px;">`;
+      emptyDays.forEach(isEmpty => {
+        if (isEmpty || activeCount === 0) {
+          cols += `<col style="width: ${emptyColPx}px;">`;
+        } else {
+          cols += `<col style="width: calc((100% - ${fixedTotal}px) / ${activeCount});">`;
+        }
+      });
+      return `<colgroup>${cols}</colgroup>`;
     }
 
     function resolveSala(text, section, turmaNome) {
@@ -1959,7 +2050,6 @@
     function formatLessonCell(text, teacher, sala) {
       if (!text || text === "-" || text === "—") return text || "-";
       if (sala && sala !== "Unidade Engenho Velho") {
-        // Remove trailing " - Sala" from main line and show as crisp subtitle
         const idx = text.lastIndexOf(" - ");
         const mainText = idx > -1 ? text.substring(0, idx) : text;
         return `<span class="lesson-main">${mainText}</span><span class="lesson-sub">📍 ${sala}</span>`;
@@ -1974,14 +2064,17 @@
         let html = `<div class="section-header"><h2>${sectionTitles[secKey]}</h2></div>`;
 
         turmas.forEach(turma => {
+          const groupName = getCanonicalTurmaGroup(secKey, turma);
+          const cardTitle = getCardTitle(secKey, turma, groupName);
           html += `
-            <div class="turma-card" data-section="${secKey}" data-turma="${turma.nome}">
+            <div class="turma-card" data-section="${secKey}" data-turma="${cardTitle}" data-turma-group="${groupName}">
               <div class="turma-title">
-                <span>${turma.nome}</span>
+                <span>${cardTitle}</span>
                 ${turma.obs ? `<span class="obs-badge">${turma.obs}</span>` : ""}
               </div>
               <div class="table-wrapper">
-                <table>
+                <table class="schedule-table">
+                  ${buildColgroupHtml(turma.aulas, 68, false)}
                   <thead>
                     <tr>
                       <th>Aula</th>
@@ -2002,7 +2095,7 @@
                           return `<td class="lesson-cell"
                             data-teacher="${teacher}"
                             data-sala="${sala}"
-                            data-turma="${turma.nome}"
+                            data-turma="${cardTitle}"
                             data-section="${secKey}"
                             data-dia="${dIdx}"
                             data-aula="${aIdx}"
@@ -2037,15 +2130,17 @@
             : "HORÁRIOS INTEGRAL — TURNO VESPERTINO (2 TURMAS • 30 AULAS)";
           intHtml += `<div class="subgroup-title" data-subgroup="${turma.turno}">${labelTurno}</div>`;
         }
-        const displayTurma = `${turma.nome} (Integral ${turma.turno})`;
+        const groupName = getCanonicalTurmaGroup("integral", turma);
+        const cardTitle = getCardTitle("integral", turma, groupName);
         intHtml += `
-          <div class="turma-card" data-section="integral" data-turno="${turma.turno}" data-turma="${displayTurma}">
+          <div class="turma-card" data-section="integral" data-turno="${turma.turno}" data-turma="${cardTitle}" data-turma-group="${groupName}">
             <div class="turma-title">
-              <span>${turma.nome} — Integral ${turma.turno}</span>
+              <span>${cardTitle}</span>
               ${turma.obs ? `<span class="obs-badge">${turma.obs}</span>` : ""}
             </div>
             <div class="table-wrapper">
-              <table>
+              <table class="schedule-table">
+                ${buildColgroupHtml(turma.aulas, 68, false)}
                 <thead>
                   <tr>
                     <th>Aula</th>
@@ -2066,7 +2161,7 @@
                         return `<td class="lesson-cell"
                           data-teacher="${teacher}"
                           data-sala="${sala}"
-                          data-turma="${displayTurma}"
+                          data-turma="${cardTitle}"
                           data-section="integral"
                           data-dia="${dIdx}"
                           data-aula="${aIdx}"
@@ -2090,7 +2185,7 @@
       const almContainer = document.getElementById("almoco");
       let almHtml = `
         <div class="section-header"><h2>${sectionTitles["almoco"]}</h2></div>
-        <div class="turma-card" data-section="almoco" data-turma="Escala de Almoço e Monitoria">
+        <div class="turma-card" data-section="almoco" data-turma="Escala de Almoço e Monitoria" data-turma-group="">
           <div class="turma-title">
             <span>Tabela 1: Escala Semanal por Dia e Horário de Almoço (11:30 às 13:15)</span>
             <span class="obs-badge">1º Almoço: 11:30–12:15 (Manhã) | 2º Almoço: 12:15–13:15 (Tarde)</span>
@@ -2144,6 +2239,12 @@
     }
 
     function populateFilterOptions() {
+      // Populate Turmas (all 15 canonical groups, uniting Regular + Integral for printing)
+      const turmaSelect = document.getElementById("turmaSelect");
+      const groups = Object.keys(turmaGroupMeta).sort((a, b) => turmaGroupMeta[a].order - turmaGroupMeta[b].order);
+      turmaSelect.innerHTML = `<option value="all">Todas as turmas (${groups.length})</option>` +
+        groups.map(g => `<option value="${g}">${turmaGroupMeta[g].label}</option>`).join("");
+
       // Populate Teachers & Salas across the entire school
       const profSet = new Set();
       const salaSet = new Set();
@@ -2164,22 +2265,6 @@
       const sortedSalas = Array.from(salaSet).sort((a, b) => a.localeCompare(b, "pt-BR"));
       salaSelect.innerHTML = `<option value="all">Todas as salas (${sortedSalas.length})</option>` +
         sortedSalas.map(s => `<option value="${s}">${s}</option>`).join("");
-    }
-
-    function updateTurmaDropdown() {
-      const select = document.getElementById("turmaSelect");
-      const prevVal = select.value;
-      const cards = document.querySelectorAll(`#${currentTab} .turma-card`);
-      const turmas = Array.from(cards).map(c => c.getAttribute("data-turma"));
-
-      select.innerHTML = `<option value="all">Todas as turmas (${turmas.length})</option>` +
-        turmas.map(t => `<option value="${t}">${t}</option>`).join("");
-
-      if (turmas.includes(prevVal)) {
-        select.value = prevVal;
-      } else {
-        select.value = "all";
-      }
     }
 
     function renderLegend(activeTeachersInView, selectedProf) {
@@ -2217,7 +2302,6 @@
         return;
       }
 
-      // Build consolidated weekly grid (Manhã 1ª-6ª, Almoço, Tarde 1ª-5ª)
       const slots = [
         { key: "mat-0", label: "Manhã • 1ª Aula" },
         { key: "mat-1", label: "Manhã • 2ª Aula" },
@@ -2296,6 +2380,7 @@
         return;
       }
 
+      const consolidatedMatrix = activeSlots.map(s => grid[s.key]);
       const titleLabel = selectedProf !== "all"
         ? `Quadro Semanal Consolidado — ${selectedProf}`
         : `Mapa Semanal de Ocupação — ${selectedSala}`;
@@ -2311,17 +2396,18 @@
             <span class="obs-badge">Total na semana: ${totalMatches} horário(s)</span>
           </div>
           <div class="table-wrapper">
-            <table>
+            <table class="schedule-table">
+              ${buildColgroupHtml(consolidatedMatrix, 150, true)}
               <thead>
                 <tr>
-                  <th style="width:155px;">Turno / Horário</th>
+                  <th>Turno / Horário</th>
                   ${dias.map(d => `<th>${d}</th>`).join("")}
                 </tr>
               </thead>
               <tbody>
                 ${activeSlots.map(s => `
                   <tr>
-                    <td class="aula-num" style="width:155px;">${s.label}</td>
+                    <td class="aula-num">${s.label}</td>
                     ${grid[s.key].map(entries => {
                       if (entries.length === 0) {
                         return `<td class="empty-cell">—</td>`;
@@ -2352,11 +2438,14 @@
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
 
       const hasDetailFilter = (selectedProf !== "all" || selectedSala !== "all" || query !== "");
-      const searchAcrossAllTabs = (selectedProf !== "all" || selectedSala !== "all" || query !== "");
+      const hasAnyFilter = (selectedTurma !== "all" || hasDetailFilter);
 
-      // Show or hide sections based on whether we are browsing a tab or searching across the school
+      const wrapper = document.getElementById("sectionsWrapper");
+      wrapper.classList.toggle("turma-filtered-mode", selectedTurma !== "all");
+
+      // Show all sections when any filter (turma, professor, sala, or query) is active
       document.querySelectorAll(".section").forEach(sec => {
-        if (searchAcrossAllTabs) {
+        if (hasAnyFilter) {
           sec.classList.add("active");
         } else {
           sec.classList.toggle("active", sec.id === currentTab);
@@ -2371,9 +2460,9 @@
       document.querySelectorAll(".section.active .turma-card").forEach(card => {
         const sec = card.getAttribute("data-section");
         const turmaName = card.getAttribute("data-turma");
+        const turmaGroup = card.getAttribute("data-turma-group");
 
-        // Turma filter applies when browsing single tab (or matching turma name)
-        const matchesTurma = (selectedTurma === "all" || turmaName === selectedTurma);
+        const matchesTurma = (selectedTurma === "all" || turmaGroup === selectedTurma);
         if (!matchesTurma) {
           card.style.display = "none";
           return;
@@ -2388,7 +2477,7 @@
             if (prof) teachersInView.add(prof);
 
             const profOk = (selectedProf === "all" || prof === selectedProf);
-            const salaOk = (selectedSala === "all"); // lunch is not a classroom
+            const salaOk = (selectedSala === "all");
             const queryOk = (!query || raw.includes(query) || prof.toLowerCase().includes(query));
 
             if (hasDetailFilter) {
@@ -2455,16 +2544,27 @@
         }
       });
 
-      // Hide empty section headers or subgroup titles when filtering
+      // Manage section headers and subgroup titles cleanly
       document.querySelectorAll(".section.active").forEach(sec => {
         const anyVisible = Array.from(sec.querySelectorAll(".turma-card")).some(c => c.style.display !== "none");
         const hdr = sec.querySelector(".section-header");
-        if (hdr) hdr.style.display = anyVisible ? "flex" : "none";
+        if (hdr) {
+          // When filtering a specific turma without detail filters, hide redundant section banners for a cleaner print layout
+          if (selectedTurma !== "all" && !hasDetailFilter) {
+            hdr.style.display = "none";
+          } else {
+            hdr.style.display = anyVisible ? "flex" : "none";
+          }
+        }
 
         sec.querySelectorAll(".subgroup-title").forEach(sub => {
           const turno = sub.getAttribute("data-subgroup");
           const anySub = Array.from(sec.querySelectorAll(`.turma-card[data-turno="${turno}"]`)).some(c => c.style.display !== "none");
-          sub.style.display = anySub ? "block" : "none";
+          if (selectedTurma !== "all" && !hasDetailFilter) {
+            sub.style.display = "none";
+          } else {
+            sub.style.display = anySub ? "block" : "none";
+          }
         });
       });
 
@@ -2505,12 +2605,12 @@
         btn.classList.add("active");
         currentTab = btn.getAttribute("data-target");
 
-        // Reset global cross-tab filters when switching tabs directly so user sees the tab cleanly
+        // Reset filters when switching tabs directly so user sees the full tab cleanly
+        document.getElementById("turmaSelect").value = "all";
         document.getElementById("profSelect").value = "all";
         document.getElementById("salaSelect").value = "all";
         document.getElementById("searchInput").value = "";
 
-        updateTurmaDropdown();
         applyFilters();
       });
     });
@@ -2539,7 +2639,6 @@
     // Initialize
     buildAllSchedules();
     populateFilterOptions();
-    updateTurmaDropdown();
     applyFilters();
   </script>
 </body>
