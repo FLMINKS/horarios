@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horários Escolares 2027 - AZC</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #eff6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #1d4ed8 100%);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 1.5rem auto;
+      padding: 0 1rem 3rem;
+    }
+
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tab-btn {
+      padding: 0.6rem 1.1rem;
+      border: 1px solid var(--border);
+      background: #f1f5f9;
+      color: var(--text);
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .filters input, .filters select {
+      padding: 0.55rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .section-header {
+      margin-bottom: 1rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.35rem;
+      color: var(--primary);
+    }
+
+    .turma-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .turma-title {
+      background: var(--accent);
+      padding: 0.85rem 1.2rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .obs-badge {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      font-size: 0.8rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 650px;
+    }
+
+    th, td {
+      padding: 0.7rem 0.85rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    th:last-child, td:last-child {
+      border-right: none;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+    }
+
+    td.aula-num {
+      font-weight: 700;
+      background: #f8fafc;
+      color: var(--muted);
+      width: 75px;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .highlight {
+      background-color: #fef08a !important;
+      font-weight: 700;
+    }
+
+    .no-results {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media print {
+      .controls, footer { display: none; }
+      .section { display: block !important; }
+      .turma-card { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Horários Escolares 2027 - AZC</h1>
+    <p>Consulta interativa por turno, turma, disciplina ou professor</p>
+  </header>
+
+  <div class="container">
+    <div class="controls">
+      <div class="tabs" id="tabs">
+        <button class="tab-btn active" data-target="matutino">Anos Iniciais - Matutino</button>
+        <button class="tab-btn" data-target="anos-finais">Anos Finais</button>
+        <button class="tab-btn" data-target="vespertino">Vespertino</button>
+        <button class="tab-btn" data-target="integral">Integral</button>
+      </div>
+
+      <div class="filters">
+        <select id="turmaSelect">
+          <option value="all">Todas as turmas</option>
+        </select>
+        <input type="text" id="searchInput" placeholder="Buscar professor ou disciplina..." />
+      </div>
+    </div>
+
+    <div id="noResults" class="no-results">
+      Nenhum horário encontrado para o filtro selecionado.
+    </div>
+
+    <!-- MATUTINO -->
+    <div id="matutino" class="section active"></div>
+
+    <!-- ANOS FINAIS -->
+    <div id="anos-finais" class="section"></div>
+
+    <!-- VESPERTINO -->
+    <div id="vespertino" class="section"></div>
+
+    <!-- INTEGRAL -->
+    <div id="integral" class="section"></div>
+  </div>
+
+  <footer>
+    Horários 2027 - AZC • Disponibilizado via GitHub Pages
+  </footer>
+
+  <script>
+    const scheduleData = {
+      matutino: {
+        title: "Horários Turno Matutino - Anos Iniciais",
+        turmas: [
+          {
+            nome: "PRÉ I - A",
+            aulas: [
+              ["PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)", "LITERATURA (LIANE)", "PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)"],
+              ["PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)", "LITERATURA (LIANE)", "ED. FÍSICA (FÁBIO)", "PRÉ I - A (ESTÉIA)"],
+              ["PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)", "ESPANHOL (DANIELA)", "PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)"],
+              ["ED. FÍSICA (FÁBIO)", "PRÉ I - A (ESTÉIA)", "XAD (FÁBIO)", "PRÉ I - A (ESTÉIA)", "ARTE (SONIZE)"],
+              ["PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)", "ED. FÍSICA (FÁBIO)", "PRÉ I - A (ESTÉIA)", "PRÉ I - A (ESTÉIA)"]
+            ]
+          },
+          {
+            nome: "PRÉ II - A",
+            aulas: [
+              ["PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)", "XAD (CLEIDE)", "PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)"],
+              ["PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)", "ED. FÍS. (CLEIDE)", "PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)"],
+              ["PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)", "ESPANHOL", "PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)"],
+              ["ED. FÍS. (CLEIDE)", "PRÉ II - A (DANIELI)", "LITERATURA", "ED. FÍS. (CLEIDE)", "PRÉ II - A (DANIELI)"],
+              ["ARTE", "PRÉ II - A (DANIELI)", "LITERATURA", "PRÉ II - A (DANIELI)", "PRÉ II - A (DANIELI)"]
+            ]
+          },
+          {
+            nome: "4º ANO",
+            aulas: [
+              ["ESPANHOL", "ED. FÍS. (CLEIDE)", "4º ANO", "4º ANO", "4º ANO"],
+              ["ESPANHOL", "4º ANO", "4º ANO", "4º ANO", "4º ANO"],
+              ["ED. FÍS. (CLEIDE)", "4º ANO", "4º ANO", "ED. FÍS. (CLEIDE)", "XAD (FÁBIO)"],
+              ["ARTE", "4º ANO", "4º ANO", "4º ANO", "4º ANO"],
+              ["LITERATURA", "4º ANO", "4º ANO", "4º ANO", "4º ANO"]
+            ]
+          },
+          {
+            nome: "5º ANO",
+            aulas: [
+              ["5º ANO (MARISA H.)", "5º ANO (MARISA H.)", "LITERATURA", "5º ANO (MARISA H.)", "5º ANO (MARISA H.)"],
+              ["ARTE", "ED. FÍS. (CLEIDE)", "XAD (FÁBIO)", "ED. FÍS. (CLEIDE)", "5º ANO (MARISA H.)"],
+              ["5º ANO (MARISA H.)", "5º ANO (MARISA H.)", "ED. FÍS. (CLEIDE)", "5º ANO (MARISA H.)", "5º ANO (MARISA H.)"],
+              ["5º ANO (MARISA H.)", "5º ANO (MARISA H.)", "ESPANHOL", "5º ANO (MARISA H.)", "5º ANO (MARISA H.)"],
+              ["5º ANO (MARISA H.)", "5º ANO (MARISA H.)", "ESPANHOL", "5º ANO (MARISA H.)", "5º ANO (MARISA H.)"]
+            ]
+          },
+          {
+            nome: "PRÉ MISTO ENG. VELHO",
+            aulas: [
+              ["PRÉ MISTO (EV)", "LITERATURA", "PRÉ MISTO (EV)", "ESPANHOL", "PRÉ MISTO (EV)"],
+              ["PRÉ MISTO (EV)", "LITERATURA", "PRÉ MISTO (EV)", "ED. FÍS (ACT)", "PRÉ MISTO (EV)"],
+              ["PRÉ MISTO (EV)", "ARTE", "PRÉ MISTO (EV)", "ED. FÍS (ACT)", "PRÉ MISTO (EV)"],
+              ["PRÉ MISTO (EV)", "PRÉ MISTO (EV)", "PRÉ MISTO (EV)", "ED. FÍS (ACT)", "PRÉ MISTO (EV)"],
+              ["PRÉ MISTO (EV)", "PRÉ MISTO (EV)", "PRÉ MISTO (EV)", "XAD (ACT)", "PRÉ MISTO (EV)"]
+            ]
+          }
+        ]
+      },
+      "anos-finais": {
+        title: "Horários Turno Matutino - Anos Finais",
+        turmas: [
+          {
+            nome: "6º ANO",
+            obs: "Precisam chegar mais tarde | José cuida o almoço na Segunda e Quinta",
+            aulas: [
+              ["ED. FÍS. (CLEIDE)", "PORTUGUÊS (LÚCIO)", "INGLÊS (JOSÉ)", "HISTÓRIA (CARLOS)", "ARTE"],
+              ["GEOGRAFIA (CRISTINA)", "PORTUGUÊS (LÚCIO)", "INGLÊS (JOSÉ)", "HISTÓRIA (CARLOS)", "ARTE"],
+              ["GEOGRAFIA (CRISTINA)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "INGLÊS (JOSÉ)", "HISTÓRIA (CARLOS)"],
+              ["MATEMÁTICA", "GEOGRAFIA (CRISTINA)", "ED. FÍS. (CLEIDE)", "PORTUGUÊS (LÚCIO)", "CIÊNCIAS (LUCIMARA)"],
+              ["MATEMÁTICA", "ED. FÍS. (CLEIDE)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "PORTUGUÊS (LÚCIO)"],
+              ["-", "ENS. REL. (CARLOS)", "-", "-", "-"]
+            ]
+          },
+          {
+            nome: "7º ANO",
+            obs: "Cristina cuida o almoço na Quarta e Quinta",
+            aulas: [
+              ["MATEMÁTICA", "ENS. REL. (CARLOS)", "ED. FÍSICA (FÁBIO)", "PORTUGUÊS (LÚCIO)", "ED. FÍSICA (FÁBIO)"],
+              ["PORTUGUÊS (LÚCIO)", "GEOGRAFIA (CRISTINA)", "HISTÓRIA (CARLOS)", "PORTUGUÊS (LÚCIO)", "HISTÓRIA (CARLOS)"],
+              ["ED. FÍSICA (FÁBIO)", "PORTUGUÊS (LÚCIO)", "HISTÓRIA (CARLOS)", "MATEMÁTICA", "ARTE"],
+              ["GEOGRAFIA (CRISTINA)", "INGLÊS (JOSÉ)", "CIÊNCIAS (LUCIMARA)", "INGLÊS (JOSÉ)", "ARTE"],
+              ["GEOGRAFIA (CRISTINA)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "INGLÊS (JOSÉ)", "CIÊNCIAS (LUCIMARA)"],
+              ["-", "MATEMÁTICA", "-", "-", "-"]
+            ]
+          },
+          {
+            nome: "8º ANO",
+            aulas: [
+              ["ARTE", "GEOGRAFIA (CRISTINA)", "HISTÓRIA (CARLOS)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)"],
+              ["ED. FÍSICA (FÁBIO)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)"],
+              ["PORTUGUÊS (LÚCIO)", "MATEMÁTICA", "GEOGRAFIA (CRISTINA)", "GEOGRAFIA (CRISTINA)", "ED. FÍSICA (FÁBIO)"],
+              ["INGLÊS (JOSÉ)", "ENS. REL. (CARLOS)", "INGLÊS (JOSÉ)", "HISTÓRIA (CARLOS)", "PORTUGUÊS (LÚCIO)"],
+              ["INGLÊS (JOSÉ)", "PORTUGUÊS (LÚCIO)", "ED. FÍSICA (FÁBIO)", "HISTÓRIA (CARLOS)", "ARTE"],
+              ["-", "PORTUGUÊS (LÚCIO)", "-", "-", "-"]
+            ]
+          },
+          {
+            nome: "9º ANO",
+            aulas: [
+              ["GEOGRAFIA (CRISTINA)", "INGLÊS (JOSÉ)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "PORTUGUÊS (LÚCIO)"],
+              ["MATEMÁTICA", "INGLÊS (JOSÉ)", "MATEMÁTICA", "CIÊNCIAS (LUCIMARA)", "PORTUGUÊS (LÚCIO)"],
+              ["MATEMÁTICA", "GEOGRAFIA (CRISTINA)", "INGLÊS (JOSÉ)", "PORTUGUÊS (LÚCIO)", "CIÊNCIAS (LUCIMARA)"],
+              ["ED. FÍS. (CLEIDE)", "ENS. REL. (CARLOS)", "ARTE", "GEOGRAFIA (CRISTINA)", "HISTÓRIA (CARLOS)"],
+              ["PORTUGUÊS (LÚCIO)", "HISTÓRIA (CARLOS)", "ARTE", "ED. FÍS. (CLEIDE)", "HISTÓRIA (CARLOS)"],
+              ["-", "ED. FÍS. (CLEIDE)", "-", "-", "-"]
+            ]
+          }
+        ]
+      },
+      vespertino: {
+        title: "Horário Vespertino",
+        turmas: [
+          {
+            nome: "PRÉ I - B",
+            aulas: [
+              ["PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "LITERATURA", "PRÉ-I B (MARITÂNIA)"],
+              ["PRÉ-I B (MARITÂNIA)", "ED. FÍSICA (FÁBIO)", "PRÉ-I B (MARITÂNIA)", "LITERATURA", "ED. FÍSICA (FÁBIO)"],
+              ["PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "ARTE", "PRÉ-I B (MARITÂNIA)"],
+              ["PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "XAD (FÁBIO)", "PRÉ-I B (MARITÂNIA)"],
+              ["ESPANHOL", "PRÉ-I B (MARITÂNIA)", "PRÉ-I B (MARITÂNIA)", "ED. FÍSICA (FÁBIO)", "PRÉ-I B (MARITÂNIA)"]
+            ]
+          },
+          {
+            nome: "PRÉ II - B",
+            aulas: [
+              ["PRÉ-II B", "PRÉ-II B", "LITERATURA", "PRÉ-II B", "ARTE"],
+              ["PRÉ-II B", "PRÉ-II B", "LITERATURA", "PRÉ-II B", "PRÉ-II B"],
+              ["PRÉ-II B", "PRÉ-II B", "ESPANHOL", "PRÉ-II B", "PRÉ-II B"],
+              ["PRÉ-II B", "ED. FÍS. (CLEIDE)", "ED. FÍS. (CLEIDE)", "ED. FÍS. (CLEIDE)", "PRÉ-II B"],
+              ["PRÉ-II B", "PRÉ-II B", "XAD (CLEIDE)", "PRÉ-II B", "PRÉ-II B"]
+            ]
+          },
+          {
+            nome: "1º ANO - A",
+            aulas: [
+              ["ARTE", "ED. FÍSICA (FÁBIO)", "ESPANHOL", "1º ANO A (EDERLI)", "ED. FÍSICA (FÁBIO)"],
+              ["1º ANO A (EDERLI)", "1º ANO A (EDERLI)", "ESPANHOL", "1º ANO A (EDERLI)", "1º ANO A (EDERLI)"],
+              ["1º ANO A (EDERLI)", "1º ANO A (EDERLI)", "XAD (FÁBIO)", "1º ANO A (EDERLI)", "1º ANO A (EDERLI)"],
+              ["1º ANO A (EDERLI)", "1º ANO A (EDERLI)", "ED. FÍSICA (FÁBIO)", "1º ANO A (EDERLI)", "1º ANO A (EDERLI)"],
+              ["1º ANO A (EDERLI)", "1º ANO A (EDERLI)", "LITERATURA", "1º ANO A (EDERLI)", "1º ANO A (EDERLI)"]
+            ]
+          },
+          {
+            nome: "1º ANO - B",
+            aulas: [
+              ["ESPANHOL", "1º ANO B", "1º ANO B", "1º ANO B", "1º ANO B"],
+              ["ESPANHOL", "1º ANO B", "1º ANO B", "ED. FÍSICA (FÁBIO)", "1º ANO B"],
+              ["ARTE", "1º ANO B", "1º ANO B", "1º ANO B", "ARTE"]
+            ]
+          }
+        ]
+      },
+      integral: {
+        title: "Atendimento Integral",
+        turmas: [
+          {
+            nome: "INTEGRAL - MATUTINO",
+            aulas: [
+              ["2º ano A", "2º ano A", "2º ano B", "PRÉ II VESP", "PRÉ I VESP"],
+              ["PRÉ I VESP", "2º ano B", "PRÉ II VESP", "2º ano A", "1º ANO A"],
+              ["PRÉ II VESP", "3º ano", "1º ANO A", "1º ANO B", "1º ANO B"],
+              ["1º ANO A", "PRÉ I VESP", "3º ano", "2º ano B", "3º ano"],
+              ["1º ANO B", "-", "-", "-", "-"]
+            ]
+          },
+          {
+            nome: "INTEGRAL - VESPERTINO",
+            aulas: [
+              ["4º ano", "4º ano", "-", "4º ano", "-"],
+              ["PRÉ MAT", "PRÉ MAT", "-", "PRÉ MAT", "-"]
+            ]
+          }
+        ]
+      }
+    };
+
+    const dias = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta"];
+    let currentTab = "matutino";
+
+    function renderSections() {
+      Object.keys(scheduleData).forEach(key => {
+        const container = document.getElementById(key);
+        const data = scheduleData[key];
+        let html = `<div class="section-header"><h2>${data.title}</h2></div>`;
+
+        data.turmas.forEach((turma, idx) => {
+          html += `
+            <div class="turma-card" data-turma="${turma.nome}">
+              <div class="turma-title">
+                <span>${turma.nome}</span>
+                ${turma.obs ? `<span class="obs-badge">${turma.obs}</span>` : ""}
+              </div>
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Aula</th>
+                      ${dias.map(d => `<th>${d}</th>`).join("")}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${turma.aulas.map((linha, aIdx) => `
+                      <tr>
+                        <td class="aula-num">${aIdx + 1}ª</td>
+                        ${linha.map(cel => `<td>${cel}</td>`).join("")}
+                      </tr>
+                    `).join("")}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `;
+        });
+
+        container.innerHTML = html;
+      });
+    }
+
+    function updateTurmaDropdown() {
+      const select = document.getElementById("turmaSelect");
+      const turmas = scheduleData[currentTab].turmas;
+      select.innerHTML = `<option value="all">Todas as turmas (${turmas.length})</option>` +
+        turmas.map(t => `<option value="${t.nome}">${t.nome}</option>`).join("");
+    }
+
+    function applyFilters() {
+      const selectedTurma = document.getElementById("turmaSelect").value;
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const activeSection = document.getElementById(currentTab);
+      const cards = activeSection.querySelectorAll(".turma-card");
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const turmaName = card.getAttribute("data-turma");
+        const cells = card.querySelectorAll("td:not(.aula-num)");
+        let hasMatch = false;
+
+        cells.forEach(td => {
+          td.classList.remove("highlight");
+          if (query && td.textContent.toLowerCase().includes(query)) {
+            td.classList.add("highlight");
+            hasMatch = true;
+          }
+        });
+
+        const matchesTurma = (selectedTurma === "all" || turmaName === selectedTurma);
+        const matchesQuery = (!query || hasMatch || turmaName.toLowerCase().includes(query));
+
+        if (matchesTurma && matchesQuery) {
+          card.style.display = "block";
+          visibleCount++;
+        } else {
+          card.style.display = "none";
+        }
+      });
+
+      document.getElementById("noResults").style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        document.querySelectorAll(".section").forEach(s => s.classList.remove("active"));
+        currentTab = btn.getAttribute("data-target");
+        document.getElementById(currentTab).classList.add("active");
+
+        updateTurmaDropdown();
+        applyFilters();
+      });
+    });
+
+    document.getElementById("turmaSelect").addEventListener("change", applyFilters);
+    document.getElementById("searchInput").addEventListener("input", applyFilters);
+
+    renderSections();
+    updateTurmaDropdown();
+  </script>
+</body>
+</html>
