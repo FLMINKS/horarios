@@ -541,9 +541,222 @@
       border-top: 1px solid var(--border);
     }
 
+
+    .almoco-obs {
+      font-size: 0.79rem;
+      color: #334155;
+    }
+
+    .btn-theme {
+      padding: 0.55rem 0.95rem;
+      background: #f8fafc;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      transition: all 0.18s ease;
+    }
+
+    .btn-theme:hover {
+      background: #e2e8f0;
+    }
+
+    /* Modo Noturno */
+    body.dark-mode {
+      --primary: #3b82f6;
+      --primary-dark: #1d4ed8;
+      --primary-light: #60a5fa;
+      --bg: #0b1120;
+      --card: #111827;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #334155;
+      --accent: #1e293b;
+    }
+
+    body.dark-mode header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      border-bottom: 1px solid #334155;
+    }
+
+    body.dark-mode .tab-btn {
+      background: #1e293b;
+      color: #e2e8f0;
+      border-color: #334155;
+    }
+
+    body.dark-mode .tab-btn:hover {
+      background: #334155;
+    }
+
+    body.dark-mode .tab-btn.active {
+      background: #2563eb;
+      color: #fff;
+      border-color: #3b82f6;
+    }
+
+    body.dark-mode .btn-theme {
+      background: #1e293b;
+      color: #f8fafc;
+      border-color: #475569;
+    }
+
+    body.dark-mode .btn-theme:hover {
+      background: #334155;
+    }
+
+    body.dark-mode .filters-bar {
+      border-top-color: #1e293b;
+    }
+
+    body.dark-mode .filter-group select,
+    body.dark-mode .filter-group input {
+      background: #1e293b;
+      color: #f1f5f9;
+      border-color: #334155;
+    }
+
+    body.dark-mode .btn-clear {
+      background: #1e293b;
+      color: #cbd5e1;
+      border-color: #334155;
+    }
+
+    body.dark-mode .btn-clear:hover {
+      background: #450a0a;
+      color: #fecaca;
+      border-color: #7f1d1d;
+    }
+
+    body.dark-mode .active-filter-banner {
+      background: #172554;
+      border-color: #1d4ed8;
+      color: #dbeafe;
+    }
+
+    body.dark-mode .section-header {
+      border-bottom-color: #334155;
+    }
+
+    body.dark-mode .section-header h2 {
+      color: #93c5fd;
+    }
+
+    body.dark-mode .subgroup-title {
+      background: #1e3a8a;
+      color: #f8fafc;
+    }
+
+    body.dark-mode .turma-title {
+      background: #1e293b;
+      color: #93c5fd;
+    }
+
+    body.dark-mode .consolidated-card .turma-title {
+      background: #1d4ed8;
+      color: #fff;
+    }
+
+    body.dark-mode .obs-badge {
+      background: #451a03;
+      color: #fde68a;
+      border-color: #92400e;
+    }
+
+    body.dark-mode th,
+    body.dark-mode td {
+      border-color: #334155;
+    }
+
+    body.dark-mode th {
+      background: #1e293b;
+      color: #cbd5e1;
+    }
+
+    body.dark-mode td.aula-num {
+      background: #0f172a;
+      color: #cbd5e1;
+    }
+
+    body.dark-mode td.empty-cell {
+      background: #0f172a;
+      color: #475569;
+    }
+
+    body.dark-mode .cell-dimmed {
+      background-color: #0f172a !important;
+      color: #475569 !important;
+      border-color: #1e293b !important;
+    }
+
+    body.dark-mode .cell-dimmed .lesson-main,
+    body.dark-mode .cell-dimmed .lesson-sub {
+      color: #475569 !important;
+    }
+
+    body.dark-mode .cell-matched {
+      box-shadow: inset 0 0 0 2px #ffffff;
+    }
+
+    body.dark-mode .almoco-table td.almoco-horario {
+      background: #1e293b;
+      color: #93c5fd;
+    }
+
+    body.dark-mode .almoco-turma-line,
+    body.dark-mode .almoco-obs {
+      color: #e2e8f0;
+    }
+
+    body.dark-mode .almoco-pill.pill-dimmed {
+      background-color: #0f172a !important;
+      color: #475569 !important;
+      border-left-color: #334155 !important;
+    }
+
     @media print {
-      body {
+      body,
+      body.dark-mode {
         background: #fff !important;
+        color: #0f172a !important;
+      }
+      body.dark-mode .turma-card {
+        background: #fff !important;
+        border-color: #64748b !important;
+      }
+      body.dark-mode .turma-title {
+        background: #eff6ff !important;
+        color: #1e3a8a !important;
+      }
+      body.dark-mode .consolidated-card .turma-title {
+        background: #1e3a8a !important;
+        color: #fff !important;
+      }
+      body.dark-mode th {
+        background: #f1f5f9 !important;
+        color: #334155 !important;
+      }
+      body.dark-mode td.aula-num,
+      body.dark-mode td.empty-cell {
+        background: #f8fafc !important;
+        color: #334155 !important;
+      }
+      body.dark-mode th,
+      body.dark-mode td {
+        border-color: #cbd5e1 !important;
+      }
+      body.dark-mode .almoco-table td.almoco-horario {
+        background: #eff6ff !important;
+        color: #1e3a8a !important;
+      }
+      body.dark-mode .almoco-turma-line,
+      body.dark-mode .almoco-obs {
+        color: #1e293b !important;
       }
       header {
         background: #1e3a8a !important;
@@ -623,6 +836,9 @@
         </div>
 
         <div class="print-actions">
+          <button class="btn-theme" id="themeToggleBtn" type="button" title="Alternar entre Modo Claro e Modo Noturno">
+            🌙 <span>Modo Noturno</span>
+          </button>
           <label class="print-color-toggle" title="Mantém as cores dos professores ao imprimir ou salvar em PDF">
             <input type="checkbox" id="printColorCheck" checked />
             Imprimir colorido
@@ -2233,7 +2449,7 @@
                       }).join("")}</td>`;
                     }).join("")}
                     <td style="font-size:0.8rem; font-weight:600;">${row.cobertura.replace(/\n/g, "<br>")}</td>
-                    <td style="font-size:0.79rem; color:#334155;">${row.obs.replace(/\n/g, "<br>")}</td>
+                    <td class="almoco-obs">${row.obs.replace(/\n/g, "<br>")}</td>
                   </tr>
                 `).join("")}
               </tbody>
@@ -2640,6 +2856,28 @@
 
     document.getElementById("printBtn").addEventListener("click", () => {
       window.print();
+    });
+
+    const themeToggleBtn = document.getElementById("themeToggleBtn");
+    function applyTheme(isDark) {
+      document.body.classList.toggle("dark-mode", isDark);
+      themeToggleBtn.innerHTML = isDark
+        ? '☀️ <span>Modo Claro</span>'
+        : '🌙 <span>Modo Noturno</span>';
+    }
+
+    try {
+      if (localStorage.getItem("azc_theme_2027") === "dark") {
+        applyTheme(true);
+      }
+    } catch (e) {}
+
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = !document.body.classList.contains("dark-mode");
+      applyTheme(isDark);
+      try {
+        localStorage.setItem("azc_theme_2027", isDark ? "dark" : "light");
+      } catch (e) {}
     });
 
     // Initialize
