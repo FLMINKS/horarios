@@ -10,64 +10,40 @@
       --primary-light: #3b82f6;
       --bg: #f1f5f9;
       --card: #ffffff;
-      --surface: #f8fafc;
-      --th-bg: #f1f5f9;
       --text: #0f172a;
       --muted: #475569;
       --border: #cbd5e1;
       --accent: #eff6ff;
-      --input-bg: #ffffff;
-    }
-    body.dark {
-      --primary: #3b82f6;
-      --primary-light: #60a5fa;
-      --bg: #0b1120;
-      --card: #111827;
-      --surface: #1e293b;
-      --th-bg: #1e293b;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --border: #334155;
-      --accent: #172554;
-      --input-bg: #0f172a;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg); color: var(--text); line-height: 1.45;
       -webkit-print-color-adjust: exact; print-color-adjust: exact;
-      transition: background .2s, color .2s;
     }
     header {
-      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
-      color: #fff; padding: 1.4rem 1rem; text-align: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,.18); position: relative;
+      background: linear-gradient(135deg, var(--primary) 0%, #1d4ed8 100%);
+      color: #fff; padding: 1.5rem 1rem; text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,.12);
     }
-    body.dark header { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
     header h1 { font-size: 1.8rem; margin-bottom: .2rem; }
     header p { font-size: .92rem; opacity: .92; }
-    .theme-btn {
-      padding: .5rem .85rem; border: 1px solid var(--border); background: var(--surface);
-      color: var(--text); border-radius: 8px; font-weight: 600; font-size: .85rem; cursor: pointer;
-    }
-    .theme-btn:hover { opacity: .88; }
     .print-banner { display: none; }
     .container { max-width: 1360px; margin: 1.2rem auto; padding: 0 1rem 3rem; }
     .controls {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
       padding: 1rem 1.15rem; margin-bottom: 1.1rem; display: flex; flex-direction: column;
-      gap: .85rem; box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      gap: .85rem; box-shadow: 0 2px 6px rgba(15,23,42,.05);
     }
     .controls-top { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; justify-content: space-between; }
     .tabs { display: flex; flex-wrap: wrap; gap: .45rem; }
     .tab-btn {
-      padding: .52rem .95rem; border: 1px solid var(--border); background: var(--surface);
+      padding: .52rem .95rem; border: 1px solid var(--border); background: #f8fafc;
       color: var(--text); border-radius: 8px; font-weight: 600; font-size: .88rem; cursor: pointer;
     }
-    .tab-btn:hover { border-color: var(--primary-light); }
-    .tab-btn.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
-    body.dark .tab-btn.active { background: #2563eb; border-color: #2563eb; }
-    .print-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+    .tab-btn:hover { background: #e2e8f0; }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .print-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
     .print-color-toggle { display: inline-flex; align-items: center; gap: .35rem; font-size: .84rem; color: var(--muted); cursor: pointer; }
     .btn-print {
       padding: .52rem .95rem; background: #0f766e; color: #fff; border: none; border-radius: 8px;
@@ -76,16 +52,16 @@
     .btn-print:hover { background: #115e59; }
     .filters-bar {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
-      gap: .65rem; align-items: end; padding-top: .75rem; border-top: 1px solid var(--border);
+      gap: .65rem; align-items: end; padding-top: .75rem; border-top: 1px solid #e2e8f0;
     }
     .filter-group { display: flex; flex-direction: column; gap: .25rem; }
     .filter-group label { font-size: .74rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
     .filter-group select, .filter-group input {
       width: 100%; padding: .5rem .7rem; border: 1px solid var(--border);
-      border-radius: 8px; font-size: .88rem; background: var(--input-bg); color: var(--text);
+      border-radius: 8px; font-size: .88rem; background: #fff; color: var(--text);
     }
     .btn-clear {
-      padding: .5rem .85rem; border: 1px solid var(--border); background: var(--surface);
+      padding: .5rem .85rem; border: 1px solid var(--border); background: #f8fafc;
       color: var(--muted); border-radius: 8px; font-weight: 600; font-size: .85rem; cursor: pointer; height: 36px;
     }
     .btn-clear:hover { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
@@ -98,20 +74,19 @@
     .legend-items { display: flex; flex-wrap: wrap; gap: .38rem; }
     .legend-chip {
       display: inline-flex; align-items: center; gap: .35rem; padding: .24rem .58rem;
-      border-radius: 6px; font-size: .78rem; font-weight: 600; border: 1px solid rgba(15,23,42,.22);
+      border-radius: 6px; font-size: .78rem; font-weight: 600; border: 1px solid rgba(15,23,42,.18);
       cursor: pointer; color: #0f172a;
     }
     .legend-chip.dimmed { opacity: .32; filter: grayscale(85%); }
-    .section-header { margin: .8rem 0 .8rem; padding-bottom: .3rem; border-bottom: 2px solid var(--border); }
+    .section-header { margin: .5rem 0 .8rem; padding-bottom: .3rem; border-bottom: 2px solid #cbd5e1; }
     .section-header h2 { font-size: 1.22rem; color: var(--primary); }
-    body.dark .section-header h2 { color: #93c5fd; }
     .subgroup-title {
       margin: 1.1rem 0 .65rem; padding: .48rem .85rem; background: #1e3a8a; color: #fff;
       border-radius: 8px; font-size: .95rem; font-weight: 700;
     }
     .turma-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      margin-bottom: 1.25rem; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.06);
+      margin-bottom: 1.25rem; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.04);
     }
     .turma-card.consolidated { border: 2px solid var(--primary); }
     .turma-title {
@@ -119,46 +94,44 @@
       color: var(--primary); border-bottom: 1px solid var(--border);
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem;
     }
-    body.dark .turma-title { color: #dbeafe; }
-    .turma-card.consolidated .turma-title { background: #1e3a8a; color: #fff; }
+    .turma-card.consolidated .turma-title { background: var(--primary); color: #fff; }
     .obs-badge {
       background: #fef3c7; color: #92400e; border: 1px solid #fde68a;
       font-size: .76rem; padding: .2rem .55rem; border-radius: 6px; font-weight: 600;
     }
-    body.dark .obs-badge { background: #451a03; color: #fde68a; border-color: #92400e; }
     .table-wrapper { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; min-width: 660px; }
     th, td {
-      padding: .52rem .6rem; text-align: center; border-bottom: 1px solid var(--border);
-      border-right: 1px solid var(--border); font-size: .84rem; vertical-align: middle;
+      padding: .52rem .6rem; text-align: center; border-bottom: 1px solid #cbd5e1;
+      border-right: 1px solid #cbd5e1; font-size: .84rem; vertical-align: middle;
     }
     th:last-child, td:last-child { border-right: none; }
-    th { background: var(--th-bg); color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: .76rem; }
-    td.aula-num { font-weight: 700; background: var(--surface); color: var(--text); width: 92px; }
-    td.empty-cell { background: var(--surface); color: var(--muted); }
+    th { background: #f1f5f9; color: #334155; font-weight: 700; text-transform: uppercase; font-size: .76rem; }
+    td.aula-num { font-weight: 700; background: #f8fafc; color: #334155; width: 92px; }
+    td.empty-cell { background: #f8fafc; color: #94a3b8; }
     .lesson-main { display: block; font-weight: 700; font-size: .83rem; color: #0f172a; }
     .lesson-prof { display: block; font-size: .75rem; color: #1e293b; }
     .lesson-sala { display: block; font-size: .71rem; color: #334155; opacity: .9; }
-    .cell-dimmed { background: var(--surface) !important; color: var(--muted) !important; }
-    .cell-dimmed span { color: var(--muted) !important; font-weight: 400 !important; }
-    .cell-matched { box-shadow: inset 0 0 0 2px rgba(15,23,42,.55); }
+    .cell-dimmed { background: #f8fafc !important; color: #94a3b8 !important; }
+    .cell-dimmed span { color: #94a3b8 !important; font-weight: 400 !important; }
+    .cell-matched { box-shadow: inset 0 0 0 2px rgba(15,23,42,.45); }
     .almoco-pill {
       display: block; padding: .3rem .5rem; margin-bottom: .32rem; border-radius: 6px;
       border-left: 4px solid #1e3a8a; font-size: .8rem; font-weight: 600; text-align: left; color: #0f172a;
     }
-    .almoco-pill.pill-dimmed { background: var(--surface) !important; color: var(--muted) !important; border-left-color: var(--border) !important; }
+    .almoco-pill.pill-dimmed { background: #f8fafc !important; color: #94a3b8 !important; border-left-color: #cbd5e1 !important; }
     .no-results {
       text-align: center; padding: 2rem; color: var(--muted); background: var(--card);
       border-radius: 12px; border: 1px solid var(--border); font-weight: 600; display: none;
     }
     footer { text-align: center; padding: 1.4rem; color: var(--muted); font-size: .84rem; border-top: 1px solid var(--border); }
     @media print {
-      body, body.dark { background: #fff !important; color: #0f172a !important; --bg:#fff; --card:#fff; --surface:#f8fafc; --th-bg:#f1f5f9; --text:#0f172a; --muted:#475569; --border:#cbd5e1; --accent:#eff6ff; }
+      body { background: #fff !important; }
       header { padding: .8rem 1rem !important; box-shadow: none !important; }
       .controls, .legend-box, footer { display: none !important; }
       .print-banner {
         display: block !important; background: #f1f5f9; border: 1px solid #94a3b8;
-        padding: .45rem .8rem; margin-bottom: .8rem; border-radius: 6px; font-size: .86rem; font-weight: 700; color: #0f172a;
+        padding: .45rem .8rem; margin-bottom: .8rem; border-radius: 6px; font-size: .86rem; font-weight: 700;
       }
       .container { max-width: 100% !important; margin: .4rem auto !important; padding: 0 !important; }
       .turma-card { break-inside: avoid; box-shadow: none !important; margin-bottom: .9rem !important; }
@@ -180,15 +153,13 @@
     <div class="controls">
       <div class="controls-top">
         <div class="tabs" id="tabs">
-          <button class="tab-btn active" data-tab="todos">📋 Todos</button>
-          <button class="tab-btn" data-tab="matutino">Matutino</button>
+          <button class="tab-btn active" data-tab="matutino">Matutino</button>
           <button class="tab-btn" data-tab="anos-finais">Anos Finais</button>
           <button class="tab-btn" data-tab="vespertino">Vespertino</button>
           <button class="tab-btn" data-tab="integral">Integral</button>
           <button class="tab-btn" data-tab="almoco">Horário Almoço</button>
         </div>
         <div class="print-actions">
-          <button class="theme-btn" id="themeToggle" type="button" title="Alternar modo claro/noturno">🌙 Noturno</button>
           <label class="print-color-toggle"><input type="checkbox" id="printColorCheck" checked /> Imprimir colorido</label>
           <button class="btn-print" id="printBtn" type="button">🖨️ Imprimir</button>
         </div>
@@ -2987,9 +2958,9 @@
    "turma": "4ANO",
    "dia": "QUA",
    "aula": 3,
-   "disciplina": "REG",
-   "professor": "ARIANA",
-   "sala": "",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "LAB_INF",
    "fixa": "SIM",
    "texto_original": ""
   },
@@ -3086,8 +3057,8 @@
    "turma": "4ANO",
    "dia": "SEX",
    "aula": 2,
-   "disciplina": "XAD",
-   "professor": "FABIO",
+   "disciplina": "REG",
+   "professor": "ARIANA",
    "sala": "",
    "fixa": "SIM",
    "texto_original": ""
@@ -3253,7 +3224,7 @@
    "aula": 2,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "",
+   "sala": "LAB_INF",
    "fixa": "SIM",
    "texto_original": ""
   },
@@ -6014,7 +5985,7 @@
    "aula": 4,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "",
+   "sala": "LAB_INF",
    "fixa": "SIM",
    "texto_original": ""
   },
@@ -6344,7 +6315,7 @@
    "aula": 4,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "",
+   "sala": "LAB_INF",
    "fixa": "SIM",
    "texto_original": ""
   },
@@ -7211,17 +7182,6 @@
    "turma": "I_2ANOA",
    "dia": "QUI",
    "aula": 3,
-   "disciplina": "LAB_DIG",
-   "professor": "LUAN",
-   "sala": "LAB_INF",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 4,
    "disciplina": "PRAT_CORP",
    "professor": "KAUE",
    "sala": "GINASIO",
@@ -7232,10 +7192,21 @@
    "turno": "MAT",
    "turma": "I_2ANOA",
    "dia": "QUI",
-   "aula": 5,
+   "aula": 4,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
    "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7860,9 +7831,9 @@
    "turma": "I_PRE2B",
    "dia": "QUI",
    "aula": 2,
-   "disciplina": "LING_CORP",
-   "professor": "ANDRINA",
-   "sala": "GINASIO",
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7882,9 +7853,9 @@
    "turma": "I_PRE2B",
    "dia": "QUI",
    "aula": 4,
-   "disciplina": "INT_DIG",
-   "professor": "LUAN",
-   "sala": "LAB_INF",
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7915,8 +7886,8 @@
    "turma": "I_4ANO",
    "dia": "SEG",
    "aula": 2,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
    "sala": "SALA03",
    "fixa": "NAO",
    "texto_original": ""
@@ -7948,8 +7919,8 @@
    "turma": "I_4ANO",
    "dia": "SEG",
    "aula": 5,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
    "sala": "SALA03",
    "fixa": "NAO",
    "texto_original": ""
@@ -8256,12 +8227,6 @@
    "funcao_original": "Prof. Pré II - A Integral"
   },
   {
-   "dia": "SEG",
-   "almoco": "2",
-   "professor": "LARISSA",
-   "funcao_original": "Prof. Educação Ambiental"
-  },
-  {
    "dia": "TER",
    "almoco": "1",
    "professor": "ESTEIA",
@@ -8336,12 +8301,6 @@
   {
    "dia": "QUI",
    "almoco": "1",
-   "professor": "ESTEIA",
-   "funcao_original": "Prof.ª Estéia (Integral)"
-  },
-  {
-   "dia": "QUI",
-   "almoco": "1",
    "professor": "LUAN",
    "funcao_original": "Prof. Educação Digital"
   },
@@ -8440,6 +8399,54 @@
    "almoco": "2",
    "professor": "CLEIDE",
    "funcao_original": "Prof.ª Cleide"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "1",
+   "professor": "LARISSA",
+   "funcao_original": "Prof.ª Larissa"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "2",
+   "professor": "LARISSA",
+   "funcao_original": "Prof.ª Larissa"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "1",
+   "professor": "LARISSA",
+   "funcao_original": "Prof.ª Larissa"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "LARISSA",
+   "funcao_original": "Prof.ª Larissa"
+  },
+  {
+   "dia": "TER",
+   "almoco": "2",
+   "professor": "LARISSA",
+   "funcao_original": "Prof.ª Larissa"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "1",
+   "professor": "ESTEIA",
+   "funcao_original": "Prof.ª Estéia"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "KAUE",
+   "funcao_original": "Prof. Kaue"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura (Regular)"
   }
  ],
  "restricoes": [
@@ -8974,12 +8981,12 @@
    "origem": "PROFESSORES"
   }
  ],
- "publicado_em": "19/12/2026 às 16:07"
+ "publicado_em": "19/12/2026 às 16:51"
 };
     const DIAS = ["SEG", "TER", "QUA", "QUI", "SEX"];
     const DIAS_NOME = { SEG: "Segunda", TER: "Terça", QUA: "Quarta", QUI: "Quinta", SEX: "Sexta" };
     let DATA = null;
-    let currentTab = "todos";
+    let currentTab = "matutino";
 
     function byId(list) {
       const m = {};
@@ -9009,9 +9016,7 @@
     function updateTurmaFilter() {
       const sel = document.getElementById("turmaSelect");
       const prev = sel.value;
-      const list = currentTab === "almoco"
-        ? []
-        : (currentTab === "todos" ? DATA.turmas : DATA.turmas.filter(t => turmaTab(t) === currentTab));
+      const list = currentTab === "almoco" ? [] : DATA.turmas.filter(t => turmaTab(t) === currentTab);
       sel.innerHTML = `<option value="all">Todas as turmas (${list.length})</option>` +
         list.map(t => `<option value="${t.id}">${t.nome}</option>`).join("");
       sel.value = list.some(t => t.id === prev) ? prev : "all";
@@ -9092,9 +9097,7 @@
       let html = "";
       let visibleCards = 0;
 
-      const tabsToRender = (hasDetail || currentTab === "todos")
-        ? ["matutino", "anos-finais", "vespertino", "integral", "almoco"]
-        : [currentTab];
+      const tabsToRender = hasDetail ? ["matutino", "anos-finais", "vespertino", "integral", "almoco"] : [currentTab];
 
       tabsToRender.forEach(tab => {
         if (tab === "almoco") {
@@ -9267,14 +9270,6 @@
     };
     document.getElementById("printColorCheck").onchange = e => document.body.classList.toggle("print-bw", !e.target.checked);
     document.getElementById("printBtn").onclick = () => window.print();
-    function applySiteTheme(dark) {
-      document.body.classList.toggle("dark", dark);
-      const btn = document.getElementById("themeToggle");
-      if (btn) btn.textContent = dark ? "☀️ Claro" : "🌙 Noturno";
-      localStorage.setItem("azc_site_theme", dark ? "dark" : "light");
-    }
-    document.getElementById("themeToggle").onclick = () => applySiteTheme(!document.body.classList.contains("dark"));
-    applySiteTheme(localStorage.getItem("azc_site_theme") === "dark");
     init();
   </script>
 </body>
