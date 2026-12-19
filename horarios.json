@@ -650,7 +650,7 @@
    "nome": "Artes Integradas",
    "abreviacao": "ART. INT.",
    "area": "Integral",
-   "sala_padrao": "SALA_ABERTA",
+   "sala_padrao": "",
    "cor": "#F4CCCC"
   },
   {
@@ -658,7 +658,7 @@
    "nome": "Linguagens Artísticas (Artes)",
    "abreviacao": "LING. ART.",
    "area": "Integral",
-   "sala_padrao": "SALA_ABERTA",
+   "sala_padrao": "",
    "cor": "#F4CCCC"
   },
   {
@@ -952,7 +952,7 @@
    "unidade": "Sede",
    "turma_base": "1ANOB",
    "sala_fixa": "SALA05",
-   "dias": "SEG;QUI;SEX",
+   "dias": "TER;QUI;SEX",
    "aulas_por_dia": 5,
    "aulas_semana": 15
   },
@@ -978,7 +978,7 @@
    "unidade": "Sede",
    "turma_base": "2ANOB",
    "sala_fixa": "SALA05",
-   "dias": "TER;QUA;QUI",
+   "dias": "TER;QUA;SEX",
    "aulas_por_dia": 5,
    "aulas_semana": 15
   },
@@ -2348,7 +2348,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2359,7 +2359,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2370,7 +2370,7 @@
    "disciplina": "ARTE",
    "professor": "ARTES2",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2381,7 +2381,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2392,7 +2392,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2403,7 +2403,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2414,7 +2414,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2425,7 +2425,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2436,7 +2436,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2447,7 +2447,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2458,7 +2458,7 @@
    "disciplina": "XAD",
    "professor": "CLEIDE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2469,7 +2469,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2480,7 +2480,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2491,7 +2491,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2502,7 +2502,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2513,7 +2513,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2524,7 +2524,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2535,7 +2535,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2546,7 +2546,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2557,7 +2557,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2568,7 +2568,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2579,7 +2579,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2590,7 +2590,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2601,7 +2601,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2612,7 +2612,7 @@
    "disciplina": "ESP",
    "professor": "ESP2",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2623,7 +2623,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2634,7 +2634,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2645,7 +2645,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2656,7 +2656,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2667,7 +2667,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2678,7 +2678,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2689,7 +2689,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2700,7 +2700,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2711,7 +2711,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2722,7 +2722,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2733,7 +2733,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2744,7 +2744,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2755,7 +2755,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2766,7 +2766,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2777,7 +2777,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2788,7 +2788,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2799,7 +2799,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2810,7 +2810,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2821,7 +2821,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2832,7 +2832,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2843,7 +2843,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2854,7 +2854,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2865,7 +2865,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2876,7 +2876,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2887,7 +2887,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2898,7 +2898,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2909,7 +2909,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2920,7 +2920,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2931,7 +2931,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2942,7 +2942,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2953,7 +2953,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2964,7 +2964,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2975,7 +2975,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2986,7 +2986,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -2997,7 +2997,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3008,7 +3008,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3019,7 +3019,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3030,7 +3030,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3041,7 +3041,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3052,7 +3052,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3063,7 +3063,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3074,7 +3074,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3085,7 +3085,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3096,7 +3096,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3107,7 +3107,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3118,7 +3118,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3129,7 +3129,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3140,7 +3140,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3151,7 +3151,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -3162,7 +3162,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4592,7 +4592,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4603,7 +4603,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4614,7 +4614,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4625,7 +4625,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4636,7 +4636,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4647,7 +4647,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4658,7 +4658,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4669,7 +4669,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4680,7 +4680,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4691,7 +4691,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4702,7 +4702,7 @@
    "disciplina": "ED_FIS",
    "professor": "KAUE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4713,7 +4713,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4724,7 +4724,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4735,7 +4735,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4746,7 +4746,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4757,7 +4757,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4768,7 +4768,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4779,7 +4779,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4790,7 +4790,7 @@
    "disciplina": "ED_FIS",
    "professor": "KAUE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4801,7 +4801,7 @@
    "disciplina": "XAD",
    "professor": "KAUE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4812,7 +4812,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4823,7 +4823,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4834,7 +4834,7 @@
    "disciplina": "ED_FIS",
    "professor": "KAUE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4845,7 +4845,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4856,7 +4856,7 @@
    "disciplina": "REG",
    "professor": "MARITANIA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4867,7 +4867,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4878,7 +4878,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4889,7 +4889,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4900,7 +4900,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4911,7 +4911,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4922,7 +4922,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4933,7 +4933,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4944,7 +4944,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4955,7 +4955,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4966,7 +4966,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4977,7 +4977,7 @@
    "disciplina": "XAD",
    "professor": "CLEIDE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4988,7 +4988,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -4999,7 +4999,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5010,7 +5010,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5021,7 +5021,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5032,7 +5032,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5043,7 +5043,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5054,7 +5054,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5065,7 +5065,7 @@
    "disciplina": "ED_FIS",
    "professor": "CLEIDE",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5076,7 +5076,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5087,7 +5087,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5098,7 +5098,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5109,7 +5109,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5120,7 +5120,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5131,7 +5131,7 @@
    "disciplina": "REG",
    "professor": "DANIELI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5142,7 +5142,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5153,7 +5153,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5164,7 +5164,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5175,7 +5175,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5186,7 +5186,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5197,7 +5197,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5208,7 +5208,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5219,7 +5219,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5230,7 +5230,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5241,7 +5241,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5252,7 +5252,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "LAB_INF",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5263,7 +5263,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5274,7 +5274,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5285,7 +5285,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5296,7 +5296,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5307,7 +5307,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5318,7 +5318,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5329,7 +5329,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5340,7 +5340,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5351,7 +5351,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5362,7 +5362,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5373,7 +5373,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5384,7 +5384,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5395,7 +5395,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5406,7 +5406,7 @@
    "disciplina": "REG",
    "professor": "EDERLI",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5417,7 +5417,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5428,7 +5428,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5439,7 +5439,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5450,7 +5450,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5461,7 +5461,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5472,7 +5472,7 @@
    "disciplina": "ED_FIS",
    "professor": "ANDRINA",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5483,7 +5483,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5494,7 +5494,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5505,7 +5505,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5516,7 +5516,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5527,7 +5527,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5538,7 +5538,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5549,7 +5549,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5560,7 +5560,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5571,7 +5571,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5582,7 +5582,7 @@
    "disciplina": "XAD",
    "professor": "ANDRINA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5593,7 +5593,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5604,7 +5604,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5615,7 +5615,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5626,7 +5626,7 @@
    "disciplina": "ED_FIS",
    "professor": "ANDRINA",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5637,7 +5637,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5648,7 +5648,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5659,7 +5659,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5670,7 +5670,7 @@
    "disciplina": "ED_FIS",
    "professor": "ANDRINA",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5681,7 +5681,7 @@
    "disciplina": "REG",
    "professor": "MARGARETE",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5692,7 +5692,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5703,7 +5703,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5714,7 +5714,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5725,7 +5725,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5736,7 +5736,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5747,7 +5747,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5758,7 +5758,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5769,7 +5769,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5780,7 +5780,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5791,7 +5791,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5802,7 +5802,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5813,7 +5813,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5824,7 +5824,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5835,7 +5835,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5846,7 +5846,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5857,7 +5857,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5868,7 +5868,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5879,7 +5879,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5890,7 +5890,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5901,7 +5901,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5912,7 +5912,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5923,7 +5923,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5934,7 +5934,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5945,7 +5945,7 @@
    "disciplina": "REG",
    "professor": "ALEXANDRA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5956,7 +5956,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5967,7 +5967,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5978,7 +5978,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -5989,7 +5989,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6000,7 +6000,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6011,7 +6011,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6022,7 +6022,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6033,7 +6033,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6044,7 +6044,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6055,7 +6055,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6066,7 +6066,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6077,7 +6077,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6088,7 +6088,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6099,7 +6099,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6110,7 +6110,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6121,7 +6121,7 @@
    "disciplina": "ARTE",
    "professor": "ARTE_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6132,7 +6132,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6143,7 +6143,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6154,7 +6154,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6165,7 +6165,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6176,7 +6176,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6187,7 +6187,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6198,7 +6198,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6209,7 +6209,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6220,7 +6220,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6231,7 +6231,7 @@
    "disciplina": "REG",
    "professor": "MARISA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6242,7 +6242,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6253,7 +6253,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6264,7 +6264,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6275,7 +6275,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6286,7 +6286,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6297,7 +6297,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6308,7 +6308,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6319,7 +6319,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6330,7 +6330,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6341,7 +6341,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6352,7 +6352,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6363,7 +6363,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6374,7 +6374,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6385,7 +6385,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6396,7 +6396,7 @@
    "disciplina": "ARTE",
    "professor": "ARTES2",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6407,7 +6407,7 @@
    "disciplina": "XAD",
    "professor": "FABIO",
    "sala": "LAB_INF",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6418,7 +6418,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6429,7 +6429,7 @@
    "disciplina": "LIT",
    "professor": "LIT_REG",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6440,7 +6440,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6451,7 +6451,7 @@
    "disciplina": "ESP",
    "professor": "MARTA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6462,7 +6462,7 @@
    "disciplina": "ED_FIS",
    "professor": "FABIO",
    "sala": "GINASIO",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6473,7 +6473,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6484,7 +6484,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6495,7 +6495,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6506,7 +6506,7 @@
    "disciplina": "REG",
    "professor": "ARIANA",
    "sala": "",
-   "fixa": "NAO",
+   "fixa": "SIM",
    "texto_original": ""
   },
   {
@@ -6516,7 +6516,7 @@
    "aula": 1,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6527,7 +6527,7 @@
    "aula": 2,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6538,7 +6538,7 @@
    "aula": 3,
    "disciplina": "ED_AMB",
    "professor": "LARISSA",
-   "sala": "BIBLIOTECA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6549,7 +6549,7 @@
    "aula": 4,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
-   "sala": "BIBLIOTECA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6560,7 +6560,7 @@
    "aula": 5,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
-   "sala": "SALA05",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6571,7 +6571,7 @@
    "aula": 1,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
-   "sala": "BIBLIOTECA",
+   "sala": "SALA_ABERTA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6604,7 +6604,7 @@
    "aula": 4,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6615,7 +6615,7 @@
    "aula": 5,
    "disciplina": "LAB_PED_II",
    "professor": "AMILIE",
-   "sala": "BIBLIOTECA",
+   "sala": "SALA_ABERTA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6677,8 +6677,41 @@
   {
    "turno": "MAT",
    "turma": "I_1ANOB",
-   "dia": "SEG",
+   "dia": "TER",
    "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "TER",
+   "aula": 4,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
    "sala": "BIBLIOTECA",
@@ -6688,8 +6721,151 @@
   {
    "turno": "MAT",
    "turma": "I_1ANOB",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
    "dia": "SEG",
    "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 3,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
    "sala": "BIBLIOTECA",
@@ -6698,53 +6874,64 @@
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEG",
-   "aula": 3,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
+   "turma": "I_2ANOA",
    "dia": "SEG",
    "aula": 4,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA05",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
+   "turma": "I_2ANOA",
    "dia": "SEG",
    "aula": 5,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "QUI",
+   "turma": "I_2ANOA",
+   "dia": "TER",
    "aula": 1,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
-   "sala": "SALA05",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "QUI",
+   "turma": "I_2ANOA",
+   "dia": "TER",
    "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 4,
    "disciplina": "PRAT_CORP",
    "professor": "KAUE",
    "sala": "GINASIO",
@@ -6753,7 +6940,40 @@
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
    "dia": "QUI",
    "aula": 3,
    "disciplina": "LAB_DIG",
@@ -6764,63 +6984,8 @@
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
+   "turma": "I_2ANOA",
    "dia": "QUI",
-   "aula": 4,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "QUI",
-   "aula": 5,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEX",
-   "aula": 1,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEX",
-   "aula": 2,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEX",
-   "aula": 3,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEX",
    "aula": 4,
    "disciplina": "PRAT_CORP",
    "professor": "KAUE",
@@ -6830,177 +6995,12 @@
   },
   {
    "turno": "MAT",
-   "turma": "I_1ANOB",
-   "dia": "SEX",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
    "aula": 5,
-   "disciplina": "PRAT_CORP",
-   "professor": "KAUE",
-   "sala": "GINASIO",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "SEG",
-   "aula": 1,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "SEG",
-   "aula": 2,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "SEG",
-   "aula": 3,
    "disciplina": "LAB_PED_I",
    "professor": "CAMILA",
    "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "SEG",
-   "aula": 4,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "SEG",
-   "aula": 5,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "TER",
-   "aula": 1,
-   "disciplina": "LAB_PED_I",
-   "professor": "CAMILA",
-   "sala": "LAB_INF",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "TER",
-   "aula": 2,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "TER",
-   "aula": 3,
-   "disciplina": "PRAT_CORP",
-   "professor": "KAUE",
-   "sala": "GINASIO",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "TER",
-   "aula": 4,
-   "disciplina": "PRAT_CORP",
-   "professor": "KAUE",
-   "sala": "GINASIO",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "TER",
-   "aula": 5,
-   "disciplina": "PRAT_CORP",
-   "professor": "KAUE",
-   "sala": "GINASIO",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 1,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 2,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 3,
-   "disciplina": "ART_INT",
-   "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 4,
-   "disciplina": "LAB_PED_I",
-   "professor": "CAMILA",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOA",
-   "dia": "QUI",
-   "aula": 5,
-   "disciplina": "LAB_DIG",
-   "professor": "LUAN",
-   "sala": "LAB_INF",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7020,9 +7020,9 @@
    "turma": "I_2ANOB",
    "dia": "TER",
    "aula": 2,
-   "disciplina": "PRAT_CORP",
-   "professor": "KAUE",
-   "sala": "GINASIO",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7031,8 +7031,8 @@
    "turma": "I_2ANOB",
    "dia": "TER",
    "aula": 3,
-   "disciplina": "ED_AMB",
-   "professor": "LARISSA",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
    "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
@@ -7044,7 +7044,7 @@
    "aula": 4,
    "disciplina": "ART_INT",
    "professor": "LIT_REG",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7055,7 +7055,7 @@
    "aula": 5,
    "disciplina": "ART_INT",
    "professor": "LIT_REG",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7066,7 +7066,7 @@
    "aula": 1,
    "disciplina": "ART_INT",
    "professor": "LIT_REG",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7097,8 +7097,8 @@
    "turma": "I_2ANOB",
    "dia": "QUA",
    "aula": 4,
-   "disciplina": "LAB_PED_II",
-   "professor": "AMILIE",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
    "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
@@ -7117,8 +7117,30 @@
   {
    "turno": "MAT",
    "turma": "I_2ANOB",
-   "dia": "QUI",
+   "dia": "SEX",
    "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "SEX",
+   "aula": 3,
    "disciplina": "PRAT_CORP",
    "professor": "KAUE",
    "sala": "GINASIO",
@@ -7128,44 +7150,22 @@
   {
    "turno": "MAT",
    "turma": "I_2ANOB",
-   "dia": "QUI",
-   "aula": 2,
-   "disciplina": "LAB_PED_I",
-   "professor": "CAMILA",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOB",
-   "dia": "QUI",
-   "aula": 3,
-   "disciplina": "LAB_PED_I",
-   "professor": "CAMILA",
-   "sala": "SALA05",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOB",
-   "dia": "QUI",
+   "dia": "SEX",
    "aula": 4,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "SEX",
+   "aula": 5,
    "disciplina": "LAB_DIG",
    "professor": "LUAN",
    "sala": "LAB_INF",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_2ANOB",
-   "dia": "QUI",
-   "aula": 5,
-   "disciplina": "LAB_PED_I",
-   "professor": "CAMILA",
-   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7187,7 +7187,7 @@
    "aula": 2,
    "disciplina": "ED_AMB",
    "professor": "LARISSA",
-   "sala": "SALA05",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7231,7 +7231,7 @@
    "aula": 1,
    "disciplina": "LAB_PED_II",
    "professor": "AMILIE",
-   "sala": "SALA05",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7275,7 +7275,7 @@
    "aula": 5,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7286,7 +7286,7 @@
    "aula": 1,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7297,7 +7297,7 @@
    "aula": 2,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA01",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7363,7 +7363,7 @@
    "aula": 3,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "LAB_INF",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7374,7 +7374,7 @@
    "aula": 4,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "LAB_INF",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7396,7 +7396,7 @@
    "aula": 1,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "SALA05",
+   "sala": "SALA_ABERTA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7440,7 +7440,7 @@
    "aula": 5,
    "disciplina": "SOCIOAMB",
    "professor": "ESTEIA",
-   "sala": "SALA05",
+   "sala": "SALA_ABERTA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7473,7 +7473,7 @@
    "aula": 3,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7484,7 +7484,7 @@
    "aula": 4,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7495,7 +7495,7 @@
    "aula": 5,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7526,9 +7526,9 @@
    "turma": "I_PRE2B",
    "dia": "SEG",
    "aula": 3,
-   "disciplina": "LING_CORP",
-   "professor": "ANDRINA",
-   "sala": "GINASIO",
+   "disciplina": "LING_ART",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7550,7 +7550,7 @@
    "aula": 5,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "LAB_INF",
+   "sala": "SALA05",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7561,7 +7561,7 @@
    "aula": 1,
    "disciplina": "SOCIOAMB",
    "professor": "ESTEIA",
-   "sala": "SALA01",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7570,9 +7570,9 @@
    "turma": "I_PRE2B",
    "dia": "QUA",
    "aula": 2,
-   "disciplina": "LING_ART",
-   "professor": "LIT_REG",
-   "sala": "SALA_ABERTA",
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7583,7 +7583,7 @@
    "aula": 3,
    "disciplina": "LING_ART",
    "professor": "LIT_REG",
-   "sala": "SALA_ABERTA",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7594,7 +7594,7 @@
    "aula": 4,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "SALA01",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7605,7 +7605,7 @@
    "aula": 5,
    "disciplina": "LAB_MULT",
    "professor": "ESTEIA",
-   "sala": "SALA01",
+   "sala": "BIBLIOTECA",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7614,42 +7614,42 @@
    "turma": "I_PRE2B",
    "dia": "QUI",
    "aula": 1,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 4,
    "disciplina": "INT_DIG",
    "professor": "LUAN",
    "sala": "LAB_INF",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_PRE2B",
-   "dia": "QUI",
-   "aula": 2,
-   "disciplina": "LAB_MULT",
-   "professor": "ESTEIA",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_PRE2B",
-   "dia": "QUI",
-   "aula": 3,
-   "disciplina": "SOCIOAMB",
-   "professor": "ESTEIA",
-   "sala": "SALA01",
-   "fixa": "NAO",
-   "texto_original": ""
-  },
-  {
-   "turno": "MAT",
-   "turma": "I_PRE2B",
-   "dia": "QUI",
-   "aula": 4,
-   "disciplina": "LING_CORP",
-   "professor": "ANDRINA",
-   "sala": "GINASIO",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7704,7 +7704,7 @@
    "aula": 4,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA03",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7715,7 +7715,7 @@
    "aula": 5,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA03",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7825,7 +7825,7 @@
    "aula": 5,
    "disciplina": "ART_INT",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA03",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7858,7 +7858,7 @@
    "aula": 3,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA09",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7968,7 +7968,7 @@
    "aula": 3,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA09",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -7979,7 +7979,7 @@
    "aula": 4,
    "disciplina": "LING_ART",
    "professor": "ARTES2",
-   "sala": "SALA_ABERTA",
+   "sala": "SALA09",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -8013,12 +8013,6 @@
    "almoco": "1",
    "professor": "LIT_REG",
    "funcao_original": "Prof. Literatura — Regular"
-  },
-  {
-   "dia": "SEG",
-   "almoco": "2",
-   "professor": "CLEIDE",
-   "funcao_original": "Prof.ª Cleide (Ed. Física — 40h)"
   },
   {
    "dia": "SEG",
@@ -8119,12 +8113,6 @@
   {
    "dia": "QUI",
    "almoco": "2",
-   "professor": "CLEIDE",
-   "funcao_original": "Prof.ª Cleide (Ed. Física — 40h)"
-  },
-  {
-   "dia": "QUI",
-   "almoco": "2",
    "professor": "CAMILA",
    "funcao_original": "Prof. Pré II - A Integral"
   },
@@ -8142,12 +8130,6 @@
   },
   {
    "dia": "SEX",
-   "almoco": "1",
-   "professor": "LIT_REG",
-   "funcao_original": "Prof. Literatura — Regular"
-  },
-  {
-   "dia": "SEX",
    "almoco": "2",
    "professor": "LARISSA",
    "funcao_original": "Prof. Educação Ambiental"
@@ -8157,12 +8139,6 @@
    "almoco": "2",
    "professor": "LUAN",
    "funcao_original": "Prof. Educação Digital"
-  },
-  {
-   "dia": "SEX",
-   "almoco": "2",
-   "professor": "LIT_REG",
-   "funcao_original": "Prof. Literatura — Regular"
   },
   {
    "dia": "SEG",
@@ -8205,6 +8181,30 @@
    "almoco": "1",
    "professor": "KAUE",
    "funcao_original": "Prof. Kaue"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura (Regular)"
+  },
+  {
+   "dia": "TER",
+   "almoco": "1",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura (Regular)"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "2",
+   "professor": "CLEIDE",
+   "funcao_original": "Prof.ª Cleide"
+  },
+  {
+   "dia": "TER",
+   "almoco": "2",
+   "professor": "CLEIDE",
+   "funcao_original": "Prof.ª Cleide"
   }
  ],
  "restricoes": [
@@ -8326,7 +8326,7 @@
    "peso": "PREFERENCIA",
    "descricao": "Aulas de Artes acontecem na Sala Aberta.",
    "origem": "INTEGRAL",
-   "ativa": "SIM"
+   "ativa": "NAO"
   },
   {
    "id": "R12",
@@ -8360,7 +8360,7 @@
    "turno": "MAT",
    "valor": "4",
    "peso": "PREFERENCIA",
-   "descricao": "No máximo 4 turmas pequenas do integral por dia (sono).",
+   "descricao": "No máximo 4 turmas do 1º ano ou mais novos juntas no almoço/sono.",
    "origem": "MUDANÇAS",
    "ativa": "SIM"
   },
@@ -8687,6 +8687,18 @@
    "descricao": "Margarete folga na QUI (não terça).",
    "origem": "solicitacao",
    "ativa": "SIM"
+  },
+  {
+   "id": "R42",
+   "tipo": "SALA_SO_DIAS",
+   "alvo": "BIBLIOTECA",
+   "dias": "SEG;TER;QUA;SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Biblioteca livre na(s) QUI (sem 3º e 4º ano).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
   }
  ],
  "pendencias": [
@@ -8727,5 +8739,5 @@
    "origem": "PROFESSORES"
   }
  ],
- "publicado_em": "19/12/2026 às 15:23"
+ "publicado_em": "19/12/2026 às 16:07"
 }
