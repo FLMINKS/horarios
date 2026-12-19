@@ -1,0 +1,8731 @@
+{
+ "config": [
+  {
+   "chave": "escola",
+   "valor": "EBM Anna Zamarchi Coldebella",
+   "descricao": "Nome da escola"
+  },
+  {
+   "chave": "sigla",
+   "valor": "AZC",
+   "descricao": ""
+  },
+  {
+   "chave": "ano_letivo",
+   "valor": "2027",
+   "descricao": ""
+  },
+  {
+   "chave": "dias",
+   "valor": "SEG;TER;QUA;QUI;SEX",
+   "descricao": "Códigos dos dias usados nas outras abas"
+  },
+  {
+   "chave": "dia_SEG",
+   "valor": "Segunda",
+   "descricao": ""
+  },
+  {
+   "chave": "dia_TER",
+   "valor": "Terça",
+   "descricao": ""
+  },
+  {
+   "chave": "dia_QUA",
+   "valor": "Quarta",
+   "descricao": ""
+  },
+  {
+   "chave": "dia_QUI",
+   "valor": "Quinta",
+   "descricao": ""
+  },
+  {
+   "chave": "dia_SEX",
+   "valor": "Sexta",
+   "descricao": ""
+  },
+  {
+   "chave": "turnos",
+   "valor": "MAT;VESP",
+   "descricao": "MAT = Matutino, VESP = Vespertino"
+  },
+  {
+   "chave": "aulas_por_turno_MAT",
+   "valor": "6",
+   "descricao": "Anos Finais usam 6ª aula na terça"
+  },
+  {
+   "chave": "aulas_por_turno_VESP",
+   "valor": "5",
+   "descricao": ""
+  },
+  {
+   "chave": "MAT_aula1",
+   "valor": "",
+   "descricao": "Preencher: ex. 07:30-08:15"
+  },
+  {
+   "chave": "MAT_aula2",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "MAT_aula3",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "MAT_aula4",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "MAT_aula5",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "MAT_aula6",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "VESP_aula1",
+   "valor": "",
+   "descricao": "Preencher: ex. 13:15-14:00"
+  },
+  {
+   "chave": "VESP_aula2",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "VESP_aula3",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "VESP_aula4",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "VESP_aula5",
+   "valor": "",
+   "descricao": ""
+  },
+  {
+   "chave": "almoco_1",
+   "valor": "11:30-12:15",
+   "descricao": "1º Almoço / Monitoria (Integral Matutino)"
+  },
+  {
+   "chave": "almoco_2",
+   "valor": "12:15-13:15",
+   "descricao": "2º Almoço / Monitoria (Integral Vespertino)"
+  },
+  {
+   "chave": "regra_almocos_devidos",
+   "valor": "INT((16 - aulas_no_turno) / 2)",
+   "descricao": "Professores com < 15 aulas no turno"
+  },
+  {
+   "chave": "isencao_almoco_40h",
+   "valor": "32",
+   "descricao": "Professores com >= 32 aulas semanais não cuidam almoço"
+  },
+  {
+   "chave": "site_url",
+   "valor": "https://flminks.github.io/horarios/",
+   "descricao": ""
+  },
+  {
+   "chave": "versao_padrao",
+   "valor": "1",
+   "descricao": "Versão do formato desta planilha"
+  }
+ ],
+ "professores": [
+  {
+   "id": "ALEXANDRA",
+   "nome": "Alexandra",
+   "nome_exibicao": "Prof.ª Alexandra",
+   "funcao": "Regência 2º Ano A",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#60c8e2",
+   "aulas_mat": 0,
+   "aulas_vesp": 17,
+   "aulas_total": 17,
+   "obs": ""
+  },
+  {
+   "id": "AMILIE",
+   "nome": "Amilie",
+   "nome_exibicao": "Prof.ª Amilie",
+   "funcao": "Lab. Ped. II - Matemática (Integral)",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#BFDBFE",
+   "aulas_mat": 15,
+   "aulas_vesp": 3,
+   "aulas_total": 18,
+   "obs": ""
+  },
+  {
+   "id": "ANDRINA",
+   "nome": "Andrina",
+   "nome_exibicao": "Prof.ª Andrina",
+   "funcao": "Ed. Física Integral (antigo 'Prof. 2') + Ed. Física/Xadrez Eng. Velho (antigo 'ACT')",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#6ab986",
+   "aulas_mat": 14,
+   "aulas_vesp": 4,
+   "aulas_total": 18,
+   "obs": "Folga na quinta (legenda Integral). Colocar as aulas de Engenho Velho."
+  },
+  {
+   "id": "ARIAN",
+   "nome": "Arian",
+   "nome_exibicao": "Prof. Arian",
+   "funcao": "Matemática (Anos Finais)",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#fe8158",
+   "aulas_mat": 16,
+   "aulas_vesp": 0,
+   "aulas_total": 16,
+   "obs": ""
+  },
+  {
+   "id": "ARIANA",
+   "nome": "Ariana",
+   "nome_exibicao": "Prof.ª Ariana",
+   "funcao": "Regência 4º Ano (mat.) e 3º Ano (vesp.)",
+   "jornada": "40h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#DDD6FE",
+   "aulas_mat": 17,
+   "aulas_vesp": 17,
+   "aulas_total": 34,
+   "obs": "Antes havia linha separada 'Regente 4º Ano' — unificada."
+  },
+  {
+   "id": "ARTE_REG",
+   "nome": "Arte Regular (a definir)",
+   "nome_exibicao": "Prof. Arte (Regular)",
+   "funcao": "Arte (Regular)",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "SIM",
+   "cor": "#FED7AA",
+   "aulas_mat": 10,
+   "aulas_vesp": 6,
+   "aulas_total": 16,
+   "obs": "Vem do concurso; pode vir 20h em um turno só. Planilha antiga diz 'não cuida do almoço', mas a escala de almoço o inclui."
+  },
+  {
+   "id": "ARTES2",
+   "nome": "Artes 2 (a definir)",
+   "nome_exibicao": "Prof. Artes 2",
+   "funcao": "Artes Integradas + Linguagens Artísticas (Integral) + Arte e Literatura de Eng. Velho",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "SIM",
+   "cor": "#A5F3FC",
+   "aulas_mat": 19,
+   "aulas_vesp": 7,
+   "aulas_total": 26,
+   "obs": "Pega todas as aulas de Artes do Integral e precisa de um dia de AD."
+  },
+  {
+   "id": "CAMILA",
+   "nome": "Camila",
+   "nome_exibicao": "Prof.ª Camila",
+   "funcao": "Lab. Ped. I - Linguagens + Pré II-A Integral",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#FECACA",
+   "aulas_mat": 15,
+   "aulas_vesp": 9,
+   "aulas_total": 24,
+   "obs": "Pode ficar com menos horário de almoço para pegar o Pré II-A."
+  },
+  {
+   "id": "CARLOS",
+   "nome": "Carlos",
+   "nome_exibicao": "Prof. Carlos",
+   "funcao": "História e Ensino Religioso",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#D9F99D",
+   "aulas_mat": 16,
+   "aulas_vesp": 0,
+   "aulas_total": 16,
+   "obs": ""
+  },
+  {
+   "id": "CLEIDE",
+   "nome": "Cleide",
+   "nome_exibicao": "Prof.ª Cleide",
+   "funcao": "Educação Física e Xadrez",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#fbda37",
+   "aulas_mat": 16,
+   "aulas_vesp": 12,
+   "aulas_total": 28,
+   "obs": "Folga na sexta."
+  },
+  {
+   "id": "CRISTINA",
+   "nome": "Cristina",
+   "nome_exibicao": "Prof.ª Cristina",
+   "funcao": "Geografia",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#d973f2",
+   "aulas_mat": 12,
+   "aulas_vesp": 0,
+   "aulas_total": 12,
+   "obs": "Sai 12:30 nos dias de almoço."
+  },
+  {
+   "id": "DANIELI",
+   "nome": "Danieli",
+   "nome_exibicao": "Prof.ª Danieli",
+   "funcao": "Regência Pré II-A (mat.) e Pré II-B (vesp.)",
+   "jornada": "40h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#99F6E4",
+   "aulas_mat": 17,
+   "aulas_vesp": 17,
+   "aulas_total": 34,
+   "obs": "Antes havia linha separada 'Regente Pré II-B' — unificada."
+  },
+  {
+   "id": "EDERLI",
+   "nome": "Ederli",
+   "nome_exibicao": "Prof.ª Ederli",
+   "funcao": "Regência 1º Ano A",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#fef295",
+   "aulas_mat": 0,
+   "aulas_vesp": 17,
+   "aulas_total": 17,
+   "obs": ""
+  },
+  {
+   "id": "ESP2",
+   "nome": "Espanhol 2 / ACT (a definir)",
+   "nome_exibicao": "Prof. Espanhol 2",
+   "funcao": "Espanhol (Pré II-A e Pré Misto EV)",
+   "jornada": "parcial",
+   "cuida_almoco": "NAO",
+   "a_definir": "SIM",
+   "cor": "#be95ea",
+   "aulas_mat": 2,
+   "aulas_vesp": 0,
+   "aulas_total": 2,
+   "obs": "Aulas só na sexta (aba MUDANÇAS)."
+  },
+  {
+   "id": "ESTEIA",
+   "nome": "Estéia",
+   "nome_exibicao": "Prof.ª Estéia",
+   "funcao": "Lab. Múltiplas Linguagens + Infância e Rel. Socioamb. (Integral)",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#BAE6FD",
+   "aulas_mat": 12,
+   "aulas_vesp": 0,
+   "aulas_total": 12,
+   "obs": "Não vem quarta e sexta. Sai 12:30 nos dias de almoço."
+  },
+  {
+   "id": "FABIO",
+   "nome": "Fábio",
+   "nome_exibicao": "Prof. Fábio",
+   "funcao": "Educação Física e Xadrez",
+   "jornada": "40h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#1f7bf4",
+   "aulas_mat": 11,
+   "aulas_vesp": 16,
+   "aulas_total": 27,
+   "obs": ""
+  },
+  {
+   "id": "JOSE",
+   "nome": "José",
+   "nome_exibicao": "Prof. José",
+   "funcao": "Língua Inglesa",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#5b9f74",
+   "aulas_mat": 12,
+   "aulas_vesp": 0,
+   "aulas_total": 12,
+   "obs": ""
+  },
+  {
+   "id": "KAUE",
+   "nome": "Kaue",
+   "nome_exibicao": "Prof. Kaue",
+   "funcao": "Ed. Física Integral (antigo 'Prof. 1')",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#d57f30",
+   "aulas_mat": 12,
+   "aulas_vesp": 4,
+   "aulas_total": 16,
+   "obs": "Folgas terça "
+  },
+  {
+   "id": "LARISSA",
+   "nome": "Larissa",
+   "nome_exibicao": "Prof.ª Larissa",
+   "funcao": "Educação Ambiental e Cidadania (Integral)",
+   "jornada": "40h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#A7F3D0",
+   "aulas_mat": 10,
+   "aulas_vesp": 2,
+   "aulas_total": 12,
+   "obs": "Não vem na quinta."
+  },
+  {
+   "id": "LIT_REG",
+   "nome": "Literatura Regular (a definir)",
+   "nome_exibicao": "Prof. Literatura (Regular)",
+   "funcao": "Literatura (Regular)",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "SIM",
+   "cor": "#FDBA74",
+   "aulas_mat": 10,
+   "aulas_vesp": 9,
+   "aulas_total": 19,
+   "obs": "Aulas ainda não foram para escolha (aguarda Arte do concurso)."
+  },
+  {
+   "id": "LUAN",
+   "nome": "Luan",
+   "nome_exibicao": "Prof. Luan",
+   "funcao": "Lab. Ed. Digital + Interação Digital e Ludicidade (Integral)",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#fe6767",
+   "aulas_mat": 7,
+   "aulas_vesp": 2,
+   "aulas_total": 9,
+   "obs": "Só quinta e sexta (tem outra escola). Não mudar os dias."
+  },
+  {
+   "id": "LUCIMARA",
+   "nome": "Lucimara",
+   "nome_exibicao": "Prof.ª Lucimara",
+   "funcao": "Ciências",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#C4B5FD",
+   "aulas_mat": 12,
+   "aulas_vesp": 0,
+   "aulas_total": 12,
+   "obs": "Trabalha em outra escola — não cuida almoço."
+  },
+  {
+   "id": "LUCIO",
+   "nome": "Lúcio",
+   "nome_exibicao": "Prof. Lúcio",
+   "funcao": "Língua Portuguesa",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#8dceb4",
+   "aulas_mat": 16,
+   "aulas_vesp": 0,
+   "aulas_total": 16,
+   "obs": ""
+  },
+  {
+   "id": "MARGARETE",
+   "nome": "Margarete",
+   "nome_exibicao": "Prof.ª Margarete",
+   "funcao": "Regência 1º Ano B",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#FCA5A5",
+   "aulas_mat": 0,
+   "aulas_vesp": 17,
+   "aulas_total": 17,
+   "obs": ""
+  },
+  {
+   "id": "MARISA",
+   "nome": "Marisa H.",
+   "nome_exibicao": "Prof.ª Marisa H.",
+   "funcao": "Regência 5º Ano (mat.) e 2º Ano B (vesp.)",
+   "jornada": "40h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#BEF264",
+   "aulas_mat": 17,
+   "aulas_vesp": 17,
+   "aulas_total": 34,
+   "obs": ""
+  },
+  {
+   "id": "MARITANIA",
+   "nome": "Maritânia",
+   "nome_exibicao": "Prof.ª Maritânia",
+   "funcao": "Regência Pré I-B",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "NAO",
+   "cor": "#c6f967",
+   "aulas_mat": 0,
+   "aulas_vesp": 17,
+   "aulas_total": 17,
+   "obs": ""
+  },
+  {
+   "id": "MARTA",
+   "nome": "Marta",
+   "nome_exibicao": "Prof.ª Marta",
+   "funcao": "Espanhol (Regular)",
+   "jornada": "20h",
+   "cuida_almoco": "SIM",
+   "a_definir": "NAO",
+   "cor": "#ffa742",
+   "aulas_mat": 4,
+   "aulas_vesp": 12,
+   "aulas_total": 16,
+   "obs": "Não pode vir na segunda (outra escola)."
+  },
+  {
+   "id": "REG_EV",
+   "nome": "Regente Pré Misto EV (a definir)",
+   "nome_exibicao": "Regente Pré Misto EV",
+   "funcao": "Regência Pré Misto Eng. Velho",
+   "jornada": "20h",
+   "cuida_almoco": "NAO",
+   "a_definir": "SIM",
+   "cor": "#FDE047",
+   "aulas_mat": 17,
+   "aulas_vesp": 0,
+   "aulas_total": 17,
+   "obs": ""
+  }
+ ],
+ "disciplinas": [
+  {
+   "id": "REG",
+   "nome": "Regência",
+   "abreviacao": "REG",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#E2E8F0"
+  },
+  {
+   "id": "ED_FIS",
+   "nome": "Educação Física",
+   "abreviacao": "ED. FÍS.",
+   "area": "Regular",
+   "sala_padrao": "GINASIO",
+   "cor": "#FEF3C7"
+  },
+  {
+   "id": "XAD",
+   "nome": "Xadrez",
+   "abreviacao": "XAD",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#E5E7EB"
+  },
+  {
+   "id": "ESP",
+   "nome": "Espanhol",
+   "abreviacao": "ESP",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#FEE2E2"
+  },
+  {
+   "id": "ARTE",
+   "nome": "Arte",
+   "abreviacao": "ARTE",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#FCE7F3"
+  },
+  {
+   "id": "LIT",
+   "nome": "Literatura",
+   "abreviacao": "LIT",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#EDE9FE"
+  },
+  {
+   "id": "POR",
+   "nome": "Língua Portuguesa",
+   "abreviacao": "PORT",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#DBEAFE"
+  },
+  {
+   "id": "MAT",
+   "nome": "Matemática",
+   "abreviacao": "MAT",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#DCFCE7"
+  },
+  {
+   "id": "ING",
+   "nome": "Língua Inglesa",
+   "abreviacao": "ING",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#E0F2FE"
+  },
+  {
+   "id": "HIS",
+   "nome": "História",
+   "abreviacao": "HIST",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#FFEDD5"
+  },
+  {
+   "id": "GEO",
+   "nome": "Geografia",
+   "abreviacao": "GEO",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#ECFCCB"
+  },
+  {
+   "id": "CIE",
+   "nome": "Ciências",
+   "abreviacao": "CIÊN",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#CCFBF1"
+  },
+  {
+   "id": "ENS_REL",
+   "nome": "Ensino Religioso",
+   "abreviacao": "ENS. REL.",
+   "area": "Regular",
+   "sala_padrao": "",
+   "cor": "#F5F5F4"
+  },
+  {
+   "id": "ART_INT",
+   "nome": "Artes Integradas",
+   "abreviacao": "ART. INT.",
+   "area": "Integral",
+   "sala_padrao": "SALA_ABERTA",
+   "cor": "#F4CCCC"
+  },
+  {
+   "id": "LING_ART",
+   "nome": "Linguagens Artísticas (Artes)",
+   "abreviacao": "LING. ART.",
+   "area": "Integral",
+   "sala_padrao": "SALA_ABERTA",
+   "cor": "#F4CCCC"
+  },
+  {
+   "id": "PRAT_CORP",
+   "nome": "Práticas Corporais (Ed. Física)",
+   "abreviacao": "PRÁT. CORP.",
+   "area": "Integral",
+   "sala_padrao": "GINASIO",
+   "cor": "#CFE2F3"
+  },
+  {
+   "id": "LING_CORP",
+   "nome": "Linguagens Corporais (Ed. Física)",
+   "abreviacao": "LING. CORP.",
+   "area": "Integral",
+   "sala_padrao": "GINASIO",
+   "cor": "#B4E1E7"
+  },
+  {
+   "id": "LAB_PED_I",
+   "nome": "Lab. Ped. I - Linguagens",
+   "abreviacao": "LAB. PED. I",
+   "area": "Integral",
+   "sala_padrao": "",
+   "cor": "#FCE5CD"
+  },
+  {
+   "id": "LAB_PED_II",
+   "nome": "Lab. Ped. II - Matemática",
+   "abreviacao": "LAB. PED. II",
+   "area": "Integral",
+   "sala_padrao": "",
+   "cor": "#F9CB9C"
+  },
+  {
+   "id": "ED_AMB",
+   "nome": "Ed. Ambiental e Cidadania",
+   "abreviacao": "ED. AMB.",
+   "area": "Integral",
+   "sala_padrao": "",
+   "cor": "#E2EFDA"
+  },
+  {
+   "id": "LAB_DIG",
+   "nome": "Lab. de Educação Digital",
+   "abreviacao": "LAB. DIG.",
+   "area": "Integral",
+   "sala_padrao": "LAB_INF",
+   "cor": "#D9D2E9"
+  },
+  {
+   "id": "INT_DIG",
+   "nome": "Interação Digital e Ludicidade",
+   "abreviacao": "INT. DIG.",
+   "area": "Integral",
+   "sala_padrao": "LAB_INF",
+   "cor": "#D9D2E9"
+  },
+  {
+   "id": "LAB_MULT",
+   "nome": "Lab. Múltiplas Linguagens",
+   "abreviacao": "MÚLT. LING.",
+   "area": "Integral",
+   "sala_padrao": "",
+   "cor": "#D9EAD3"
+  },
+  {
+   "id": "SOCIOAMB",
+   "nome": "Infância e Rel. Socioambientais",
+   "abreviacao": "SOCIOAMB.",
+   "area": "Integral",
+   "sala_padrao": "",
+   "cor": "#E2EFDA"
+  }
+ ],
+ "turmas": [
+  {
+   "id": "PRE2A",
+   "nome": "Pré II - A",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "4ANO",
+   "nome": "4º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "5ANO",
+   "nome": "5º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "PREMEV",
+   "nome": "Pré Misto Eng. Velho",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Educação Infantil",
+   "unidade": "Engenho Velho",
+   "turma_base": "",
+   "sala_fixa": "EV",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "6ANO",
+   "nome": "6º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Finais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 6,
+   "aulas_semana": 26
+  },
+  {
+   "id": "7ANO",
+   "nome": "7º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Finais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 6,
+   "aulas_semana": 26
+  },
+  {
+   "id": "8ANO",
+   "nome": "8º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Finais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 6,
+   "aulas_semana": 26
+  },
+  {
+   "id": "9ANO",
+   "nome": "9º Ano",
+   "turno": "MAT",
+   "modalidade": "Regular",
+   "segmento": "Anos Finais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 6,
+   "aulas_semana": 26
+  },
+  {
+   "id": "PRE1B",
+   "nome": "Pré I - B",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "PRE2B",
+   "nome": "Pré II - B",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "1ANOA",
+   "nome": "1º Ano - A",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "1ANOB",
+   "nome": "1º Ano - B",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "2ANOA",
+   "nome": "2º Ano - A",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "2ANOB",
+   "nome": "2º Ano - B",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "3ANO",
+   "nome": "3º Ano",
+   "turno": "VESP",
+   "modalidade": "Regular",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "",
+   "sala_fixa": "",
+   "dias": "SEG;TER;QUA;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 25
+  },
+  {
+   "id": "I_1ANOA",
+   "nome": "1º Ano A — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "1ANOA",
+   "sala_fixa": "SALA01",
+   "dias": "SEG;QUA;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_1ANOB",
+   "nome": "1º Ano B — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "1ANOB",
+   "sala_fixa": "SALA05",
+   "dias": "SEG;QUI;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_2ANOA",
+   "nome": "2º Ano A — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "2ANOA",
+   "sala_fixa": "SALA01",
+   "dias": "SEG;TER;QUI",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_2ANOB",
+   "nome": "2º Ano B — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "2ANOB",
+   "sala_fixa": "SALA05",
+   "dias": "TER;QUA;QUI",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_3ANO",
+   "nome": "3º Ano — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "3ANO",
+   "sala_fixa": "SALA01",
+   "dias": "TER;QUA;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_PRE1B",
+   "nome": "Pré I - B — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "PRE1B",
+   "sala_fixa": "SALA05",
+   "dias": "SEG;TER;SEX",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_PRE2B",
+   "nome": "Pré II - B — Integral",
+   "turno": "MAT",
+   "modalidade": "Integral",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "PRE2B",
+   "sala_fixa": "SALA01",
+   "dias": "SEG;QUA;QUI",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_4ANO",
+   "nome": "4º Ano — Integral",
+   "turno": "VESP",
+   "modalidade": "Integral",
+   "segmento": "Anos Iniciais",
+   "unidade": "Sede",
+   "turma_base": "4ANO",
+   "sala_fixa": "SALA03",
+   "dias": "SEG;TER;QUI",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  },
+  {
+   "id": "I_PRE2A",
+   "nome": "Pré II - A — Integral",
+   "turno": "VESP",
+   "modalidade": "Integral",
+   "segmento": "Educação Infantil",
+   "unidade": "Sede",
+   "turma_base": "PRE2A",
+   "sala_fixa": "SALA09",
+   "dias": "SEG;TER;QUI",
+   "aulas_por_dia": 5,
+   "aulas_semana": 15
+  }
+ ],
+ "salas": [
+  {
+   "id": "SALA01",
+   "nome": "Sala 01",
+   "tipo": "Sala de aula",
+   "disponibilidade": "Integral Matutino",
+   "obs": ""
+  },
+  {
+   "id": "SALA03",
+   "nome": "Sala 03",
+   "tipo": "Sala de aula",
+   "disponibilidade": "Integral Vespertino",
+   "obs": ""
+  },
+  {
+   "id": "SALA05",
+   "nome": "Sala 05",
+   "tipo": "Sala de aula",
+   "disponibilidade": "Integral Matutino",
+   "obs": ""
+  },
+  {
+   "id": "SALA09",
+   "nome": "Sala 09",
+   "tipo": "Sala de aula",
+   "disponibilidade": "Integral Vespertino",
+   "obs": ""
+  },
+  {
+   "id": "LAB_INF",
+   "nome": "Laboratório de Informática",
+   "tipo": "Laboratório",
+   "disponibilidade": "Dia todo",
+   "obs": "Aulas só quinta e sexta; usar o mínimo possível."
+  },
+  {
+   "id": "BIBLIOTECA",
+   "nome": "Biblioteca",
+   "tipo": "Biblioteca",
+   "disponibilidade": "Dia todo",
+   "obs": "Usar o mínimo possível."
+  },
+  {
+   "id": "SALA_ABERTA",
+   "nome": "Sala Aberta",
+   "tipo": "Ambiente",
+   "disponibilidade": "Dia todo",
+   "obs": "Preferencial para todas as aulas de Artes."
+  },
+  {
+   "id": "GINASIO",
+   "nome": "Ginásio",
+   "tipo": "Quadra",
+   "disponibilidade": "Dia todo",
+   "obs": "Exclusivo para Educação Física. | Aulas de educação física para da Cleide e o Fábio são no Ginásio"
+  },
+  {
+   "id": "EV",
+   "nome": "Unidade Engenho Velho",
+   "tipo": "Unidade externa",
+   "disponibilidade": "Matutino",
+   "obs": "Extensão Pré Misto."
+  }
+ ],
+ "carga": [
+  {
+   "turma": "I_3ANO",
+   "disciplina": "PRAT_CORP",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "XAD",
+   "professor": "ANDRINA",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "XAD",
+   "professor": "KAUE",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "ED_FIS",
+   "professor": "KAUE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "XAD",
+   "professor": "CLEIDE",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "ESP",
+   "professor": "ESP2",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2A",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "4ANO",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "5ANO",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "aulas_semana": 3,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "XAD",
+   "professor": "ANDRINA",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "ESP",
+   "professor": "ESP2",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PREMEV",
+   "disciplina": "LIT",
+   "professor": "ARTES2",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "6ANO",
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "7ANO",
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "8ANO",
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "9ANO",
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE1B",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "XAD",
+   "professor": "CLEIDE",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "PRE2B",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOA",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOA",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "2ANOB",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "aulas_semana": 17,
+   "max_por_dia": 5,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "3ANO",
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "aulas_semana": 3,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOA",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_1ANOB",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOA",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "ART_INT",
+   "professor": "LIT_REG",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_2ANOB",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_3ANO",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "1ANOB",
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_3ANO",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_3ANO",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_3ANO",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_3ANO",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE1B",
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE1B",
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "aulas_semana": 5,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE1B",
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE1B",
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE1B",
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "aulas_semana": 2,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2B",
+   "disciplina": "LING_ART",
+   "professor": "LIT_REG",
+   "aulas_semana": 3,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2B",
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "aulas_semana": 5,
+   "max_por_dia": 3,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2B",
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2B",
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2B",
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "PRAT_CORP",
+   "professor": "CLEIDE",
+   "aulas_semana": 3,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_4ANO",
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2A",
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "aulas_semana": 3,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2A",
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "aulas_semana": 5,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2A",
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "aulas_semana": 1,
+   "max_por_dia": 1,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2A",
+   "disciplina": "LAB_MULT",
+   "professor": "CAMILA",
+   "aulas_semana": 4,
+   "max_por_dia": 2,
+   "obs": ""
+  },
+  {
+   "turma": "I_PRE2A",
+   "disciplina": "SOCIOAMB",
+   "professor": "CAMILA",
+   "aulas_semana": 2,
+   "max_por_dia": 2,
+   "obs": ""
+  }
+ ],
+ "horario": [
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "XAD",
+   "professor": "CLEIDE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PRE2A",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "ESP",
+   "professor": "ESP2",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "4ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "5ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "LIT",
+   "professor": "ARTES2",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "LITERATURA"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "LIT",
+   "professor": "ARTES2",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "LITERATURA"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "ARTE (2)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "REG_EV",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "PRÉ MISTO (EV)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ESP",
+   "professor": "ESP2",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "ESPANHOL (ACT)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "PREMEV",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "XAD",
+   "professor": "ANDRINA",
+   "sala": "EV",
+   "fixa": "SIM",
+   "texto_original": "XAD (ACT)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍS. (CLEIDE)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "TER",
+   "aula": 6,
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ENS. REL. (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍS. (CLEIDE)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "6ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ENS. REL. (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "TER",
+   "aula": 6,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "7ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "TER",
+   "aula": 6,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍSICA (FÁBIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "8ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍS. (CLEIDE)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "ENS_REL",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ENS. REL. (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "TER",
+   "aula": 6,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍS. (CLEIDE)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "MAT",
+   "professor": "ARIAN",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "MATEMÁTICA (ARIAN)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ING",
+   "professor": "JOSE",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "INGLÊS (JOSÉ)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "ARTE"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "SIM",
+   "texto_original": "ED. FÍS. (CLEIDE)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "GEO",
+   "professor": "CRISTINA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "GEOGRAFIA (CRISTINA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "POR",
+   "professor": "LUCIO",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "PORTUGUÊS (LÚCIO)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "CIE",
+   "professor": "LUCIMARA",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "CIÊNCIAS (LUCIMARA)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "MAT",
+   "turma": "9ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "HIS",
+   "professor": "CARLOS",
+   "sala": "",
+   "fixa": "SIM",
+   "texto_original": "HISTÓRIA (CARLOS)"
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "XAD",
+   "professor": "KAUE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE1B",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARITANIA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "XAD",
+   "professor": "CLEIDE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "PRE2B",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "DANIELI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOA",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "EDERLI",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "XAD",
+   "professor": "ANDRINA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "ED_FIS",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "1ANOB",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARGARETE",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ALEXANDRA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOA",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTE_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "2ANOB",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "MARISA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ARTE",
+   "professor": "ARTES2",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "XAD",
+   "professor": "FABIO",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LIT",
+   "professor": "LIT_REG",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ESP",
+   "professor": "MARTA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ED_FIS",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "3ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "REG",
+   "professor": "ARIANA",
+   "sala": "",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOA",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "BIBLIOTECA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_1ANOB",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOA",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "ART_INT",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "ART_INT",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "PRAT_CORP",
+   "professor": "KAUE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_2ANOB",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "PRAT_CORP",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "PRAT_CORP",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_3ANO",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "PRAT_CORP",
+   "professor": "FABIO",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "sala": "SALA05",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEX",
+   "aula": 1,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEX",
+   "aula": 2,
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEX",
+   "aula": 3,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEX",
+   "aula": 4,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE1B",
+   "dia": "SEX",
+   "aula": 5,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "LING_ART",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUA",
+   "aula": 1,
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUA",
+   "aula": 2,
+   "disciplina": "LING_ART",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUA",
+   "aula": 3,
+   "disciplina": "LING_ART",
+   "professor": "LIT_REG",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUA",
+   "aula": 4,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUA",
+   "aula": 5,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LAB_MULT",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "SOCIOAMB",
+   "professor": "ESTEIA",
+   "sala": "SALA01",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "MAT",
+   "turma": "I_PRE2B",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "LING_CORP",
+   "professor": "ANDRINA",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "PRAT_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "LAB_PED_II",
+   "professor": "AMILIE",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "ED_AMB",
+   "professor": "LARISSA",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "LAB_PED_I",
+   "professor": "CAMILA",
+   "sala": "SALA03",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "PRAT_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "PRAT_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LAB_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_4ANO",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "ART_INT",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "SEG",
+   "aula": 1,
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "SEG",
+   "aula": 2,
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "SEG",
+   "aula": 3,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "SEG",
+   "aula": 4,
+   "disciplina": "LAB_MULT",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "SEG",
+   "aula": 5,
+   "disciplina": "LAB_MULT",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "TER",
+   "aula": 1,
+   "disciplina": "SOCIOAMB",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "TER",
+   "aula": 2,
+   "disciplina": "SOCIOAMB",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "TER",
+   "aula": 3,
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "TER",
+   "aula": 4,
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "TER",
+   "aula": 5,
+   "disciplina": "LAB_MULT",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "QUI",
+   "aula": 1,
+   "disciplina": "LING_CORP",
+   "professor": "CLEIDE",
+   "sala": "GINASIO",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "QUI",
+   "aula": 2,
+   "disciplina": "LAB_MULT",
+   "professor": "CAMILA",
+   "sala": "SALA09",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "QUI",
+   "aula": 3,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "QUI",
+   "aula": 4,
+   "disciplina": "LING_ART",
+   "professor": "ARTES2",
+   "sala": "SALA_ABERTA",
+   "fixa": "NAO",
+   "texto_original": ""
+  },
+  {
+   "turno": "VESP",
+   "turma": "I_PRE2A",
+   "dia": "QUI",
+   "aula": 5,
+   "disciplina": "INT_DIG",
+   "professor": "LUAN",
+   "sala": "LAB_INF",
+   "fixa": "NAO",
+   "texto_original": ""
+  }
+ ],
+ "almoco": [
+  {
+   "dia": "SEG",
+   "almoco": "1",
+   "professor": "JOSE",
+   "funcao_original": "Prof. José (Inglês — sem 1ª aula)"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "1",
+   "professor": "LARISSA",
+   "funcao_original": "Prof. Educação Ambiental"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "1",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura — Regular"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "CLEIDE",
+   "funcao_original": "Prof.ª Cleide (Ed. Física — 40h)"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "CAMILA",
+   "funcao_original": "Prof. Pré II - A Integral"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "LARISSA",
+   "funcao_original": "Prof. Educação Ambiental"
+  },
+  {
+   "dia": "TER",
+   "almoco": "1",
+   "professor": "ESTEIA",
+   "funcao_original": "Prof.ª Estéia (Integral)"
+  },
+  {
+   "dia": "TER",
+   "almoco": "1",
+   "professor": "ANDRINA",
+   "funcao_original": "Prof. Ed. Física 2 — Integral"
+  },
+  {
+   "dia": "TER",
+   "almoco": "1",
+   "professor": "LARISSA",
+   "funcao_original": "Prof. Educação Ambiental"
+  },
+  {
+   "dia": "TER",
+   "almoco": "2",
+   "professor": "CAMILA",
+   "funcao_original": "Prof. Pré II - A Integral"
+  },
+  {
+   "dia": "TER",
+   "almoco": "2",
+   "professor": "AMILIE",
+   "funcao_original": "Prof. Lab. Ped. II — Matemática"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "2",
+   "professor": "LUAN",
+   "funcao_original": "Prof. Educação Digital"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "1",
+   "professor": "CRISTINA",
+   "funcao_original": "Prof.ª Cristina (Geografia — sem 1ª aula)"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "1",
+   "professor": "KAUE",
+   "funcao_original": "Prof. Ed. Física 1 — Integral"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "2",
+   "professor": "CAMILA",
+   "funcao_original": "Prof. Lab. Ped. I — Linguagens"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "2",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura — Regular"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "JOSE",
+   "funcao_original": "Prof. José (Inglês — sem 1ª aula)"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "CRISTINA",
+   "funcao_original": "Prof.ª Cristina (Geografia — sem 1ª aula)"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "ESTEIA",
+   "funcao_original": "Prof.ª Estéia (Integral)"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "LUAN",
+   "funcao_original": "Prof. Educação Digital"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "2",
+   "professor": "CLEIDE",
+   "funcao_original": "Prof.ª Cleide (Ed. Física — 40h)"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "2",
+   "professor": "CAMILA",
+   "funcao_original": "Prof. Pré II - A Integral"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "2",
+   "professor": "AMILIE",
+   "funcao_original": "Prof. Lab. Ped. II — Matemática"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "1",
+   "professor": "LUAN",
+   "funcao_original": "Prof. Educação Digital"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "1",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura — Regular"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "LARISSA",
+   "funcao_original": "Prof. Educação Ambiental"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "LUAN",
+   "funcao_original": "Prof. Educação Digital"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "LIT_REG",
+   "funcao_original": "Prof. Literatura — Regular"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "ANDRINA",
+   "funcao_original": "Prof.ª Andrina"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "1",
+   "professor": "ANDRINA",
+   "funcao_original": "Prof.ª Andrina"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "2",
+   "professor": "ANDRINA",
+   "funcao_original": "Prof.ª Andrina"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "ANDRINA",
+   "funcao_original": "Prof.ª Andrina"
+  },
+  {
+   "dia": "TER",
+   "almoco": "2",
+   "professor": "KAUE",
+   "funcao_original": "Prof. Kaue"
+  },
+  {
+   "dia": "QUI",
+   "almoco": "1",
+   "professor": "KAUE",
+   "funcao_original": "Prof. Kaue"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "1",
+   "professor": "KAUE",
+   "funcao_original": "Prof. Kaue"
+  }
+ ],
+ "restricoes": [
+  {
+   "id": "R01",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "MARTA",
+   "dias": "SEG",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Marta não pode vir na segunda (outra escola).",
+   "origem": "MUDANÇAS / PROFESSORES",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R02",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "ESTEIA",
+   "dias": "SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Estéia folga na sexta-feira.",
+   "origem": "INTEGRAL / legenda",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R03",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "LARISSA",
+   "dias": "QUI",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Larissa não vem na quinta.",
+   "origem": "INTEGRAL",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R04",
+   "tipo": "PROF_SO_DIAS",
+   "alvo": "LUAN",
+   "dias": "QUI;SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Educação Digital só quinta e sexta — não mudar (outra escola).",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R05",
+   "tipo": "PROF_SO_DIAS",
+   "alvo": "ESP2",
+   "dias": "SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Espanhol 2: aulas só na sexta.",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R06",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "CLEIDE",
+   "dias": "SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Cleide folga na sexta.",
+   "origem": "PROFESSORES",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R07",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "KAUE",
+   "dias": "TER",
+   "turno": "MAT",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Ed. Física Integral (Prof. 1): folgas terça e sexta.",
+   "origem": "legenda Integral",
+   "ativa": "NAO"
+  },
+  {
+   "id": "R08",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "ANDRINA",
+   "dias": "QUI",
+   "turno": "MAT",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Ed. Física Integral (Prof. 2): folga quinta.",
+   "origem": "legenda Integral",
+   "ativa": "NAO"
+  },
+  {
+   "id": "R10",
+   "tipo": "SALA_EVITAR",
+   "alvo": "LAB_INF;BIBLIOTECA",
+   "dias": "",
+   "turno": "",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Biblioteca e Lab. de Informática devem ser usados o mínimo possível.",
+   "origem": "INTEGRAL",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R11",
+   "tipo": "DISC_SALA",
+   "alvo": "ART_INT;LING_ART",
+   "dias": "",
+   "turno": "",
+   "valor": "SALA_ABERTA",
+   "peso": "PREFERENCIA",
+   "descricao": "Aulas de Artes acontecem na Sala Aberta.",
+   "origem": "INTEGRAL",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R12",
+   "tipo": "DISC_SALA",
+   "alvo": "PRAT_CORP;LING_CORP",
+   "dias": "",
+   "turno": "",
+   "valor": "GINASIO",
+   "peso": "OBRIGATORIA",
+   "descricao": "Ed. Física no ginásio.",
+   "origem": "SUGESTÃO INTEGRAL",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R13",
+   "tipo": "TURMA_SALA_NUMERADA",
+   "alvo": "I_3ANO;I_4ANO",
+   "dias": "",
+   "turno": "",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "4º e 3º ano são as turmas com mais alunos: preferência nas salas numeradas.",
+   "origem": "INTEGRAL",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R14",
+   "tipo": "INTEGRAL_MAX_TURMAS_DIA",
+   "alvo": "INTEGRAL_MAT",
+   "dias": "",
+   "turno": "MAT",
+   "valor": "4",
+   "peso": "PREFERENCIA",
+   "descricao": "No máximo 4 turmas pequenas do integral por dia (sono).",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R15",
+   "tipo": "TURMA_EVITAR_DIA",
+   "alvo": "I_2ANOA",
+   "dias": "TER",
+   "turno": "",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Mudar a turma do 2º A integral para tirar da terça.",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R16",
+   "tipo": "ALMOCO_NAO_JUNTOS",
+   "alvo": "ESTEIA;CRISTINA",
+   "dias": "",
+   "turno": "",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Estéia e Cristina saem 12:30: evitar as duas no almoço no mesmo dia.",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R17",
+   "tipo": "ALMOCO_SO_DIAS_PRESENTE",
+   "alvo": "LUAN",
+   "dias": "QUI;SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Almoços do Luan devem coincidir com os dias dele (quinta e sexta, os dois almoços).",
+   "origem": "PROFESSORES",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R18",
+   "tipo": "NAO_CUIDA_ALMOCO",
+   "alvo": "LUCIMARA",
+   "dias": "",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Lucimara não cuida almoço (outra escola).",
+   "origem": "PROFESSORES",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R19",
+   "tipo": "NAO_CUIDA_ALMOCO",
+   "alvo": "ARTE_REG",
+   "dias": "",
+   "turno": "",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Arte regular não cuida do almoço (a confirmar).",
+   "origem": "PROFESSORES",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R20",
+   "tipo": "ALMOCO_1A_AULA_LIVRE",
+   "alvo": "*",
+   "dias": "",
+   "turno": "MAT",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Quem cuida o 1º almoço chega mais tarde: sem 1ª aula nesse dia.",
+   "origem": "HORÁRIO ALMOÇO",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R21",
+   "tipo": "ALMOCO_5A_AULA_LIVRE",
+   "alvo": "*",
+   "dias": "",
+   "turno": "VESP",
+   "valor": "",
+   "peso": "PREFERENCIA",
+   "descricao": "Quem cuida o 2º almoço sai mais cedo: sem 5ª aula nesse dia.",
+   "origem": "HORÁRIO ALMOÇO",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R22",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "ARTES2",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "PREFERENCIA",
+   "descricao": "Artes 2 precisa de um dia de AD (sem aulas).",
+   "origem": "MUDANÇAS",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R23",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "ARTES2",
+   "dias": "TER",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Artes 2 folga na terça-feira (dia de AD).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R24",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "AMILIE",
+   "dias": "QUI",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Amilie (2 turnos) mantém folga na quinta-feira.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R25",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "CAMILA",
+   "dias": "SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Camila (2 turnos) mantém folga na sexta-feira.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R26",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "LIT_REG",
+   "dias": "SEG;SEX",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Literatura (2 turnos) mantém folga segunda e sexta.",
+   "origem": "solicitacao",
+   "ativa": "NAO"
+  },
+  {
+   "id": "R27",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "KAUE",
+   "dias": "QUA",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Kaue (2 turnos) mantém folga na quarta-feira.",
+   "origem": "solicitacao",
+   "ativa": "NAO"
+  },
+  {
+   "id": "R28",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "FABIO",
+   "dias": "TER;QUI",
+   "turno": "MAT",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Fábio não vem nas terças e quintas no matutino.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R29",
+   "tipo": "PROF_SEM_AULA",
+   "alvo": "CLEIDE",
+   "dias": "",
+   "turno": "VESP",
+   "valor": "5",
+   "peso": "OBRIGATORIA",
+   "descricao": "Cleide precisa sair mais cedo todos os dias (sem 5ª aula no vespertino).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R30",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "KAUE",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Kaue (2 turnos) tem 1 dia inteiro de folga (flexível).",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R31",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "ANDRINA",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Andrina (2 turnos) tem 1 dia inteiro de folga (flexível).",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R32",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "ARIANA",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Ariana (2 turnos) mantém 1 dia inteiro de folga.",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R33",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "DANIELI",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Danieli (2 turnos) mantém 1 dia inteiro de folga.",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R34",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "MARISA",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Marisa H. (2 turnos) mantém 1 dia inteiro de folga.",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R35",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "ARTE_REG",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Arte Regular (2 turnos) mantém 1 dia inteiro de folga.",
+   "origem": "otimizacao_ginasio",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R36",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "MARGARETE",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Margarete precisa de 1 dia inteiro de folga.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R37",
+   "tipo": "PROF_SO_DIAS",
+   "alvo": "MARTA",
+   "dias": "TER;QUA;QUI",
+   "turno": "VESP",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Espanhol no vespertino apenas nas terças, quartas e quintas.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R38",
+   "tipo": "REGENTE_SEM_2_FOLGAS",
+   "alvo": "*",
+   "dias": "",
+   "turno": "",
+   "valor": "PREMEV",
+   "peso": "OBRIGATORIA",
+   "descricao": "Regentes (17 aulas) não podem ter 2 aulas de folga no mesmo dia (apenas 0, 4 ou 5 aulas/dia).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R39",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "DANIELI",
+   "dias": "QUA",
+   "turno": "",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Danieli precisa folgar nas quartas-feiras.",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R40",
+   "tipo": "PROF_DIA_AD",
+   "alvo": "LIT_REG",
+   "dias": "",
+   "turno": "",
+   "valor": "1",
+   "peso": "OBRIGATORIA",
+   "descricao": "Literatura pode trabalhar 4 dias na semana (mantendo 1 dia de folga).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  },
+  {
+   "id": "R41",
+   "tipo": "PROF_INDISPONIVEL",
+   "alvo": "MARGARETE",
+   "dias": "QUI",
+   "turno": "VESP",
+   "valor": "",
+   "peso": "OBRIGATORIA",
+   "descricao": "Margarete folga na QUI (não terça).",
+   "origem": "solicitacao",
+   "ativa": "SIM"
+  }
+ ],
+ "pendencias": [
+  {
+   "descricao": "Ver se é possível Fábio pegar uma turma de tarde, para passar pro ACT 1 uma de manhã.",
+   "responsavel": "Fábio",
+   "feito": "NAO",
+   "origem": "MUDANÇAS (marcado: secretaria pode fazer)"
+  },
+  {
+   "descricao": "Arte regular (concurso) pode vir 20h em um turno só; Literatura aguarda essa definição.",
+   "responsavel": "Direção",
+   "feito": "NAO",
+   "origem": "MUDANÇAS"
+  },
+  {
+   "descricao": "Revisar dias do Integral: aba INTEGRAL (rascunho) diverge da SUGESTÃO INTEGRAL.",
+   "responsavel": "",
+   "feito": "NAO",
+   "origem": "INTEGRAL"
+  },
+  {
+   "descricao": "Definir professores 'a definir': Arte Regular, Artes 2, Literatura, Espanhol 2, Regente Pré Misto EV.",
+   "responsavel": "",
+   "feito": "NAO",
+   "origem": "PROFESSORES"
+  },
+  {
+   "descricao": "Definir horário (hora de início/fim) de cada aula na aba CONFIG.",
+   "responsavel": "",
+   "feito": "NAO",
+   "origem": "novo padrão"
+  },
+  {
+   "descricao": "Vaga 'Prof. Artes — (a definir) Linguagens Artísticas' sem turmas: confirmar se existe.",
+   "responsavel": "",
+   "feito": "NAO",
+   "origem": "PROFESSORES"
+  }
+ ],
+ "publicado_em": "19/12/2026 às 15:23"
+}
