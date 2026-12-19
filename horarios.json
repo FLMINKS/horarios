@@ -8105,12 +8105,6 @@
    "funcao_original": "Prof. Pré II - A Integral"
   },
   {
-   "dia": "QUI",
-   "almoco": "2",
-   "professor": "AMILIE",
-   "funcao_original": "Prof. Lab. Ped. II — Matemática"
-  },
-  {
    "dia": "SEX",
    "almoco": "1",
    "professor": "LUAN",
@@ -8241,6 +8235,48 @@
    "almoco": "1",
    "professor": "LIT_REG",
    "funcao_original": "Prof. Literatura (Regular)"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "1",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "SEX",
+   "almoco": "2",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "1",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "SEG",
+   "almoco": "2",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "TER",
+   "almoco": "1",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "1",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
+  },
+  {
+   "dia": "QUA",
+   "almoco": "2",
+   "professor": "AMILIE",
+   "funcao_original": "Prof.ª Amilie"
   }
  ],
  "restricoes": [
@@ -8775,5 +8811,5 @@
    "origem": "PROFESSORES"
   }
  ],
- "publicado_em": "19/12/2026 às 17:01"
+ "publicado_em": "19/12/2026 às 17:09"
 }
