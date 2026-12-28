@@ -2890,7 +2890,7 @@
    "aula": 4,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -3253,7 +3253,7 @@
    "aula": 2,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -5486,7 +5486,7 @@
    "aula": 1,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6014,7 +6014,7 @@
    "aula": 4,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6344,7 +6344,7 @@
    "aula": 4,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -6641,7 +6641,7 @@
    "aula": 1,
    "disciplina": "XAD",
    "professor": "FABIO",
-   "sala": "LAB_INF",
+   "sala": "",
    "fixa": "NAO",
    "texto_original": ""
   },
@@ -9064,7 +9064,7 @@
    "origem": "PROFESSORES"
   }
  ],
- "publicado_em": "28/12/2026 às 11:04"
+ "publicado_em": "28/12/2026 às 13:18"
 };
     const DIAS = ["SEG", "TER", "QUA", "QUI", "SEX"];
     const DIAS_NOME = { SEG: "Segunda", TER: "Terça", QUA: "Quarta", QUI: "Quinta", SEX: "Sexta" };
@@ -9099,11 +9099,20 @@
     function updateTurmaFilter() {
       const sel = document.getElementById("turmaSelect");
       const prev = sel.value;
-      const list = currentTab === "almoco"
-        ? []
-        : (currentTab === "todos" ? DATA.turmas : DATA.turmas.filter(t => turmaTab(t) === currentTab));
+      const integralBases = new Set(DATA.turmas.filter(t => t.modalidade === "Integral" && t.turma_base).map(t => t.turma_base));
+      let list = [];
+      if (currentTab === "almoco") {
+        list = [];
+      } else if (currentTab === "todos") {
+        list = DATA.turmas.filter(t => t.modalidade !== "Integral" || !t.turma_base);
+      } else {
+        list = DATA.turmas.filter(t => turmaTab(t) === currentTab);
+      }
       sel.innerHTML = `<option value="all">Todas as turmas (${list.length})</option>` +
-        list.map(t => `<option value="${t.id}">${t.nome}</option>`).join("");
+        list.map(t => {
+          const suffix = (t.modalidade !== "Integral" && integralBases.has(t.id)) ? " (+ Integral)" : "";
+          return `<option value="${t.id}">${t.nome}${suffix}</option>`;
+        }).join("");
       sel.value = list.some(t => t.id === prev) ? prev : "all";
     }
 
@@ -9182,12 +9191,22 @@
       let html = "";
       let visibleCards = 0;
 
-      const tabsToRender = (hasDetail || currentTab === "todos")
-        ? ["matutino", "anos-finais", "vespertino", "integral", "almoco"]
-        : [currentTab];
+      let matchedTurmaIds = null;
+      if (selTurma !== "all") {
+        const baseId = turmas[selTurma]?.turma_base || selTurma;
+        matchedTurmaIds = new Set([selTurma, baseId]);
+        DATA.turmas.forEach(t => { if (t.turma_base === baseId) matchedTurmaIds.add(t.id); });
+      }
+
+      const tabsToRender = selTurma !== "all"
+        ? ["matutino", "anos-finais", "vespertino", "integral"]
+        : ((hasDetail || currentTab === "todos")
+          ? ["matutino", "anos-finais", "vespertino", "integral", "almoco"]
+          : [currentTab]);
 
       tabsToRender.forEach(tab => {
         if (tab === "almoco") {
+          if (selTurma !== "all") return;
           const rows = [
             { tipo: "1", label: "1º Almoço (11:30–12:15)\nIntegral Matutino" },
             { tipo: "2", label: "2º Almoço (12:15–13:15)\nIntegral Vespertino" },
@@ -9219,7 +9238,7 @@
           return;
         }
 
-        const turmasTab = DATA.turmas.filter(t => turmaTab(t) === tab && (selTurma === "all" || t.id === selTurma));
+        const turmasTab = DATA.turmas.filter(t => turmaTab(t) === tab && (!matchedTurmaIds || matchedTurmaIds.has(t.id)));
         let secHtml = "";
         let lastSub = "";
 
@@ -9309,8 +9328,9 @@
       });
 
       const tabLabel = document.querySelector(`.tab-btn[data-tab="${currentTab}"]`)?.textContent || "";
+      const turmaLabel = selTurma !== "all" ? (turmas[selTurma]?.nome || selTurma) : "";
       document.getElementById("printBanner").textContent =
-        `Horários 2027 - AZC • ${selProf !== "all" ? profs[selProf]?.nome_exibicao : (selSala !== "all" ? salas[selSala]?.nome : tabLabel)}`;
+        `Horários 2027 - AZC • ${selProf !== "all" ? profs[selProf]?.nome_exibicao : (selSala !== "all" ? salas[selSala]?.nome : (turmaLabel || tabLabel))}`;
     }
 
     async function init() {
