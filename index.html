@@ -127,14 +127,18 @@
     }
     body.dark .obs-badge { background: #451a03; color: #fde68a; border-color: #92400e; }
     .table-wrapper { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; min-width: 660px; }
+    table.horario { width: 100%; border-collapse: collapse; min-width: 660px; table-layout: fixed; }
+    table.horario col.aula { width: 78px; }
+    table.horario col.aula-larga { width: 155px; }
+    table.horario col.dia-vazio { width: 84px; }
     th, td {
-      padding: .52rem .6rem; text-align: center; border-bottom: 1px solid var(--border);
+      padding: .5rem .52rem; text-align: center; border-bottom: 1px solid var(--border);
       border-right: 1px solid var(--border); font-size: .84rem; vertical-align: middle;
+      overflow-wrap: break-word; word-break: break-word;
     }
     th:last-child, td:last-child { border-right: none; }
-    th { background: var(--th-bg); color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: .76rem; }
-    td.aula-num { font-weight: 700; background: var(--surface); color: var(--text); width: 92px; }
+    th { background: var(--th-bg); color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: .75rem; }
+    td.aula-num { font-weight: 700; background: var(--surface); color: var(--text); }
     td.empty-cell { background: var(--surface); color: var(--muted); }
     .lesson-main { display: block; font-weight: 700; font-size: .83rem; color: #0f172a; }
     .lesson-prof { display: block; font-size: .75rem; color: #1e293b; }
@@ -152,18 +156,42 @@
       border-radius: 12px; border: 1px solid var(--border); font-weight: 600; display: none;
     }
     footer { text-align: center; padding: 1.4rem; color: var(--muted); font-size: .84rem; border-top: 1px solid var(--border); }
+    @page { size: A4 portrait; margin: 0; }
     @media print {
-      body, body.dark { background: #fff !important; color: #0f172a !important; --bg:#fff; --card:#fff; --surface:#f8fafc; --th-bg:#f1f5f9; --text:#0f172a; --muted:#475569; --border:#cbd5e1; --accent:#eff6ff; }
-      header { padding: .8rem 1rem !important; box-shadow: none !important; }
+      body, body.dark {
+        background: #fff !important; color: #0f172a !important;
+        padding: 7mm 9mm !important; line-height: 1.22 !important;
+        --bg:#fff; --card:#fff; --surface:#f8fafc; --th-bg:#f1f5f9;
+        --text:#0f172a; --muted:#475569; --border:#cbd5e1; --accent:#eff6ff;
+      }
+      header {
+        padding: .42rem .75rem !important; box-shadow: none !important;
+        border-radius: 8px; margin-bottom: .4rem !important;
+      }
+      header h1 { font-size: 1.12rem !important; margin-bottom: .08rem !important; }
+      header p { font-size: .72rem !important; }
       .controls, .legend-box, footer { display: none !important; }
       .print-banner {
         display: block !important; background: #f1f5f9; border: 1px solid #94a3b8;
-        padding: .45rem .8rem; margin-bottom: .8rem; border-radius: 6px; font-size: .86rem; font-weight: 700; color: #0f172a;
+        padding: .25rem .6rem; margin-bottom: .4rem; border-radius: 6px;
+        font-size: .78rem; font-weight: 700; color: #0f172a;
       }
-      .container { max-width: 100% !important; margin: .4rem auto !important; padding: 0 !important; }
-      .turma-card { break-inside: avoid; box-shadow: none !important; margin-bottom: .9rem !important; }
-      table { min-width: 100% !important; }
-      th, td { padding: .35rem .4rem !important; font-size: .76rem !important; }
+      .container { max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      .section-header { margin: .35rem 0 .28rem !important; padding-bottom: .15rem !important; }
+      .section-header h2 { font-size: .92rem !important; }
+      .subgroup-title { margin: .25rem 0 .25rem !important; padding: .22rem .6rem !important; font-size: .78rem !important; border-radius: 6px !important; }
+      .turma-card { break-inside: avoid; box-shadow: none !important; margin-bottom: .45rem !important; border-radius: 8px !important; }
+      .turma-title { padding: .3rem .65rem !important; font-size: .85rem !important; }
+      .obs-badge { font-size: .68rem !important; padding: .12rem .42rem !important; }
+      table.horario { min-width: 100% !important; width: 100% !important; table-layout: fixed !important; }
+      table.horario col.aula { width: 46px !important; }
+      table.horario col.aula-larga { width: 105px !important; }
+      table.horario col.dia-vazio { width: 52px !important; }
+      th, td { padding: .2rem .26rem !important; font-size: .69rem !important; line-height: 1.18 !important; }
+      th { font-size: .66rem !important; }
+      .lesson-main { font-size: .71rem !important; }
+      .lesson-prof { font-size: .65rem !important; }
+      .lesson-sala { font-size: .61rem !important; }
       body.print-bw td, body.print-bw .almoco-pill { background: #fff !important; color: #000 !important; }
     }
   </style>
@@ -9064,7 +9092,7 @@
    "origem": "PROFESSORES"
   }
  ],
- "publicado_em": "28/12/2026 às 14:56"
+ "publicado_em": "28/12/2026 às 15:40"
 };
     const DIAS = ["SEG", "TER", "QUA", "QUI", "SEX"];
     const DIAS_NOME = { SEG: "Segunda", TER: "Terça", QUA: "Quarta", QUI: "Quinta", SEX: "Sexta" };
@@ -9075,6 +9103,18 @@
       const m = {};
       (list || []).forEach(x => { m[x.id] = x; });
       return m;
+    }
+
+    function buildColgroup(firstColClass = "aula", activeDiasSet = null) {
+      const cols = [`<col class="${firstColClass}">`];
+      DIAS.forEach(d => {
+        if (activeDiasSet && !activeDiasSet.has(d)) {
+          cols.push(`<col class="dia-vazio">`);
+        } else {
+          cols.push(`<col>`);
+        }
+      });
+      return `<colgroup>${cols.join("")}</colgroup>`;
     }
 
     function turmaTab(t) {
@@ -9161,7 +9201,8 @@
         consBox.innerHTML = activeSlots.length ? `
           <div class="turma-card consolidated">
             <div class="turma-title"><span>📅 ${title}</span><span class="obs-badge">${tot} horário(s) na semana</span></div>
-            <div class="table-wrapper"><table>
+            <div class="table-wrapper"><table class="horario">
+              ${buildColgroup("aula-larga")}
               <thead><tr><th>Horário</th>${DIAS.map(d => `<th>${DIAS_NOME[d]}</th>`).join("")}</tr></thead>
               <tbody>${activeSlots.map(s => `
                 <tr>
@@ -9230,7 +9271,8 @@
           if (!hasDetail || matches > 0) {
             visibleCards++;
             html += `<div class="section-header"><h2>Escala Semanal de Almoço e Monitoria</h2></div>
-              <div class="turma-card"><div class="table-wrapper"><table>
+              <div class="turma-card"><div class="table-wrapper"><table class="horario">
+                ${buildColgroup("aula-larga")}
                 <thead><tr><th>Almoço</th>${DIAS.map(d => `<th>${DIAS_NOME[d]}</th>`).join("")}</tr></thead>
                 <tbody>${body}</tbody>
               </table></div></div>`;
@@ -9286,9 +9328,13 @@
             const info = t.modalidade === "Integral"
               ? `Dias: ${(t.dias || "").split(";").map(d => DIAS_NOME[d] || d).join(", ")} • ${aulasT.length} aulas`
               : `${aulasT.length} aulas semanais`;
+            const activeDias = t.modalidade === "Integral"
+              ? new Set(aulasT.map(h => h.dia))
+              : null;
             secHtml += `<div class="turma-card">
               <div class="turma-title"><span>${t.nome}</span><span class="obs-badge">${info}</span></div>
-              <div class="table-wrapper"><table>
+              <div class="table-wrapper"><table class="horario">
+                ${buildColgroup("aula", activeDias)}
                 <thead><tr><th>Aula</th>${DIAS.map(d => `<th>${DIAS_NOME[d]}</th>`).join("")}</tr></thead>
                 <tbody>${rowsHtml}</tbody>
               </table></div>
